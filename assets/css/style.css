@@ -123,6 +123,8 @@ th, td { border-bottom:1px solid var(--line); padding:10px 12px; text-align:left
 .site-footer .links { margin-top:22px; }
 .site-footer .links a { color:var(--green-light); margin-right:16px; text-decoration:none; font-weight:600; }
 .site-footer .links a:hover { color:var(--paper); }
+.site-footer p:last-child a { color:inherit; }
+.site-footer p:last-child a:hover { color:var(--paper); }
 .list .title-static { font-family:var(--display); font-weight:700; font-size:22px; letter-spacing:-0.02em; }
 
 /* ---------- home: services, timeline, belief ---------- */
