@@ -19,13 +19,11 @@ What I want is to help people who are building cool things get them in front of 
 <div class="gtm" role="img" aria-label="The go-to-market loop: build the product, go to market, get feedback, and repeat.">
   <p class="gtm-label">The go-to-market loop</p>
   <div class="gtm-steps">
-    <div class="gtm-step s1"><span class="n">01</span><h3>Build the product</h3><p>Make something for a real problem.</p></div>
-    <div class="gtm-arrow" aria-hidden="true">→</div>
-    <div class="gtm-step s2"><span class="n">02</span><h3>Go to market</h3><p>Put it in front of the right people.</p></div>
-    <div class="gtm-arrow" aria-hidden="true">→</div>
-    <div class="gtm-step s3"><span class="n">03</span><h3>Get feedback</h3><p>Learn what the market actually thinks.</p></div>
+    <div class="gtm-step s1"><h3>1. Build the product</h3><p>Make something for a real problem.</p></div>
+    <div class="gtm-step s2"><h3>2. Go to market</h3><p>Put it in front of the right people.</p></div>
+    <div class="gtm-step s3"><h3>3. Get feedback</h3><p>Learn what the market actually thinks.</p></div>
   </div>
-  <div class="gtm-return" aria-hidden="true"><span>↺ Repeat. The feedback shapes what you build next.</span></div>
+  <p class="gtm-return">Then repeat. The feedback shapes what you build next.</p>
 </div>
 
 ## Where I usually come in
@@ -68,6 +66,4 @@ You don't need traction, a finished product, a co-founder or a single marketing 
 {% endfor %}
 </ul>
 
-<div class="actions">
-  <a class="button secondary" href="{{ '/resources/' | relative_url }}">All resources →</a>
-</div>
+<p class="see-more"><a href="{{ '/resources/' | relative_url }}">See all resources</a></p>
