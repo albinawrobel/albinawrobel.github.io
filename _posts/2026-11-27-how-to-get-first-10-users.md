@@ -83,6 +83,8 @@ Swap the bracketed parts for your own audience and keep each message short enoug
 
 For the second ring, open with who connected you: "\[mutual contact\] mentioned you deal with \[problem\]." For the third ring, mention where you saw them ask about it, so the message reads like an answer to their question instead of a pitch.
 
+**If you're in Canada:** messages about your product fall under Canada's Anti-Spam Legislation (CASL). That covers emails, texts and social media DMs that promote something, even if it's free to start. Each message should come from you by name, say how to reach you and give people an easy way out, like "If this isn't for you, just reply and I won't follow up." You also need permission or an existing relationship before you pitch someone, which is one more reason to start with the inner ring. A warm intro covers your first message to that person, but you still need their OK to keep messaging them. The [CRTC's CASL FAQ](https://crtc.gc.ca/eng/com500/faq500.htm) has the details, and if you plan to message a lot of strangers, it's worth checking with a lawyer first.
+
 **Takeaway: every first message should start a conversation about the problem; the product comes second.**
 
 ## What happens after your first 10 users
@@ -94,3 +96,4 @@ Once you have 10 people who stuck around, you have something a cold launch can't
 - [The State of Cold Email](https://hunter.io/the-state-of-cold-email) (Hunter)
 - [Cold Email Conversion Rate](https://focus-digital.co/cold-email-conversion-rate/) (Focus Digital)
 - [Global Trust in Advertising](https://www.nielsen.com/global-trust-in-advertising) (Nielsen)
+- [Frequently Asked Questions about Canada's Anti-Spam Legislation](https://crtc.gc.ca/eng/com500/faq500.htm) (CRTC)
