@@ -50,6 +50,10 @@ defaults:
       path: ""
     values:
       image: /assets/img/share.png   # the preview picture when a link is shared
+  - scope:
+      path: "google69b3d63016e487af.html"
+    values:
+      sitemap: false                 # Google verification file, keep it out of the sitemap
 social:
   name: "Albina Wrobel"
 exclude:
