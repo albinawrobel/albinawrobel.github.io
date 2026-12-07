@@ -1,0 +1,32 @@
+---
+layout: null
+sitemap: false
+permalink: /llms.txt
+---
+# {{ site.title }}
+
+> {{ site.description | strip_newlines | strip }}
+
+{{ site.title }} is a growth marketer in Toronto, Canada. She helps founders and builders of early tech startups take what they've built to market and get real feedback from buyers. Everything in Resources is free and open source under CC BY 4.0.
+
+## Pages
+
+- [Home]({{ site.url }}/): who Albina is and how she helps founders
+- [Resources]({{ site.url }}/resources/): all free guides, articles and tools
+- [Contact]({{ site.url }}/contact/): book a call or email Albina
+
+## Guides
+{% assign guides = site.posts | where: "type", "guide" %}{% for post in guides %}
+- [{{ post.title }}]({{ site.url }}{{ post.url }}): {{ post.description }}{% endfor %}
+
+## Articles
+{% for post in site.posts %}{% unless post.type == "guide" %}
+- [{{ post.title }}]({{ site.url }}{{ post.url }}): {{ post.description }}{% endunless %}{% endfor %}
+
+## Tools
+
+- [Do I Have a Product or GTM Problem?]({{ site.url }}/resources/product-or-gtm-problem/): a 10-question quiz for founders who aren't getting traction
+
+## Optional
+
+- [Privacy]({{ site.url }}/privacy/): what this site collects and why
