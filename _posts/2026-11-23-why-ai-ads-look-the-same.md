@@ -17,6 +17,8 @@ The same pattern can be seen with the use of AI in the marketing field, with the
 
 ## Why Small Businesses Turn to AI for Marketing
 
+If you're looking for the short answer to why so many ads use AI right now, I covered it in [Why Are Ads Using AI?](/resources/why-are-ads-using-ai/)
+
 It's hard to blame a business for following this path. Logically, it makes the most sense; AI media can be produced in bulk in almost no time and at a fraction of the cost of a professional. Even on a scientific level, AI has been observed to increase the creative output of its average user. In [an experiment by Anil Doshi and Oliver Hauser](https://doi.org/10.1126/sciadv.adn5290), published in *Science Advances* in 2024, writers were asked to create short stories, and some of them were given story ideas from AI to work with. The stories written with AI's help were rated as more creative, better written, and more enjoyable than the ones written without it. The biggest boost went to the writers who were the least creative on their own.
 
 This relationship can also be observed with sole-proprietorship entrepreneurs when they enlist the aid of AI to create their media. Many new business owners don't have the spare capital to hire professionals and they often lack the skill to make the media themselves, so outsourcing to AI is their best bet. Without a deeper glance, it really does seem like there are no drawbacks to following this path.
