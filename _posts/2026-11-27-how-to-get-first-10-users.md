@@ -17,6 +17,8 @@ description: "How to get your first 10 users after you build: who to message fir
 
 When most builders finish building something, they post the link everywhere and wait for strangers to show up. It feels like launching, but in reality it's like throwing a party by taping a flyer to a lamppost and standing by the door. Nobody wants to be the first person at an empty party, and a flyer from someone they've never met isn't going to change their mind. The people who show up first are the ones who got a personal invite, and that's exactly where your first 10 users come from too.
 
+*Still building? Start with [when to start marketing your startup](/resources/when-to-start-marketing-your-startup/), then come back here once your V2 is pointed in the right direction.*
+
 ## Why cold outreach rarely gets your first users
 
 Cold outreach fails early on because it asks a stranger to take a risk with nothing to go on. For a user, trying something new means spending time, handing over an email or changing a habit, and doing that for a product nobody they know has used is a gamble with no visible payoff. On top of that, for the founder, a cold launch usually brings silence or a handful of random sign-ups, and neither tells you whether you're solving a real problem.
