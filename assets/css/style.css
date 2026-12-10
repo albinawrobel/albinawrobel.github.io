@@ -219,3 +219,18 @@ blockquote.belief::after { content:"”"; color:var(--green-light); margin-left:
 .r-extra a:hover { text-decoration:underline; }
 button.button { font:inherit; font-size:16px; font-weight:700; cursor:pointer; }
 .q-disclaimer { font-size:15px; color:var(--muted); font-style:italic; }
+
+/* ---------- voice skill coach ---------- */
+.coach-status { font-size:15px; color:var(--muted); margin:14px 0 0; min-height:1.5em; }
+.coach-steps ol { margin:0; padding-left:26px; }
+.coach-steps ol > li { margin-bottom:26px; }
+.coach-steps ol > li:last-child { margin-bottom:0; }
+.coach-steps ol > li::marker { color:var(--purple); font-weight:700; }
+.coach-steps h3 { font-size:22px; margin:0 0 6px; }
+.coach-steps p { margin:0 0 8px; }
+.coach-steps ul { margin:6px 0 0; padding-left:22px; }
+.coach-steps ul li { margin-bottom:6px; }
+.coach-steps ul li::marker { color:var(--purple); }
+.coach-tip { margin:22px 0 0 !important; font-size:17px; color:var(--muted); font-style:italic; }
+.coach-stages p { font-style:normal; }
+.coach-file { max-height:640px; overflow:auto; white-space:pre-wrap; overflow-wrap:anywhere; font-size:14.5px; }

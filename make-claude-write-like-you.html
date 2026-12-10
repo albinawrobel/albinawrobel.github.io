@@ -1,0 +1,251 @@
+---
+layout: default
+title: "How to Make Claude Write Like You"
+description: "How to make Claude write like you: a free Claude skill that turns your writing samples into a voice skill, step by step, with no prompts to copy."
+permalink: /resources/make-claude-write-like-you/
+tool: true
+---
+
+<p class="back"><a href="{{ '/resources/' | relative_url }}">All resources</a></p>
+
+<h1>Teach Claude to write like you</h1>
+
+<p class="lede">One file does the whole thing. It's a Claude skill that coaches you through the same process I used to get my voice into Claude, from your old writing samples to a skill that writes like you. There are no prompts to copy; you just answer questions and rewrite drafts.</p>
+
+<div class="actions">
+  <a class="button" href="{{ '/assets/downloads/voice-skill-coach.zip' | relative_url }}" download>Download the skill</a>
+  <button type="button" class="button secondary" id="coach-copy-top">Copy the file instead</button>
+</div>
+<p class="coach-status" id="coach-status" aria-live="polite"></p>
+
+<h2>How to use it</h2>
+
+<p>The coach is a Claude skill. You add it to your Claude account once, then start it from any chat. It takes about five minutes to set up.</p>
+
+<p>Calibration is the part that varies, and it depends on you. With five samples, Claude has less to learn from, so it usually takes more rounds to get your voice right; with fifteen, it often gets there sooner. How critical you are matters too. If you rewrite Claude's drafts closely and push back on every line that doesn't sound like you, it takes longer, but the final voice is a much closer match. If you're easier on it, you'll finish faster with a looser fit.</p>
+
+<div class="card coach-steps">
+  <ol>
+    <li>
+      <h3>Download the skill</h3>
+      <p>Click <strong>Download the skill</strong> at the top of this page. You'll get a file called voice-skill-coach.zip. Leave it zipped; Claude needs it that way.</p>
+    </li>
+    <li>
+      <h3>Turn on code execution</h3>
+      <p>Skills only work when this setting is on. In Claude, open <strong>Settings</strong>, then <strong>Capabilities</strong>, and turn on <strong>Code execution and file creation</strong> (it may be called "Create and edit files"). It's available on every plan, including Free.</p>
+    </li>
+    <li>
+      <h3>Upload it to Claude</h3>
+      <p>Click <strong>Plugins</strong> in the sidebar, then <strong>Add</strong>, then <strong>Upload plugin</strong>, and choose voice-skill-coach.zip.</p>
+      <p>If your sidebar shows <strong>Customize</strong> instead, go to <strong>Customize</strong>, then <strong>Skills</strong>, click the plus button, then <strong>Create skill</strong>, then <strong>Upload a skill</strong>. Make sure the skill is switched on once it appears in your list.</p>
+    </li>
+    <li>
+      <h3>Gather your writing samples</h3>
+      <p>This is what Claude learns your voice from, so it's worth a few extra minutes.</p>
+      <ul>
+        <li><strong>Pick writing you actually wrote,</strong> from at least three different places: something for work or school, something personal or creative, and casual messages like texts or DMs. Screenshots of texts are fine. Five to fifteen pieces is plenty.</li>
+        <li><strong>Sort them into a folder per place,</strong> for example "Work," "Personal" and "Texts."</li>
+        <li><strong>Add a short note to each folder,</strong> a text file with one or two lines on who you were writing to and how, like "Texts to close friends, totally unfiltered." This helps Claude tell your polished voice from your real one.</li>
+        <li><strong>Leave out or label anything an AI helped edit.</strong> Otherwise Claude learns the AI's habits instead of yours.</li>
+        <li><strong>Zip the whole thing</strong> into one file. On a Mac, right-click the folder and choose Compress. On Windows, right-click it and choose Send to, then Compressed (zipped) folder.</li>
+      </ul>
+    </li>
+    <li>
+      <h3>Start the coach</h3>
+      <p>Open a new chat, attach your samples zip, and type: <strong>Help me get my writing voice into a skill.</strong> Claude explains the six stages and starts with your samples. When you're done, it gives you a second skill, the one that writes like you, to upload the same way.</p>
+    </li>
+  </ol>
+  <p class="coach-tip">Can't upload skills? Copy the file instead, paste it into a new chat with your samples attached, and say "Let's start." It runs the same way; you just have to paste it again if you come back in a new chat.</p>
+</div>
+
+<h2>What happens next</h2>
+
+<p>Claude goes one stage at a time and waits for you before moving on. Plan on an afternoon, or a few short sittings.</p>
+
+<ul class="list coach-stages">
+  <li><span class="title-static">1. Your samples</span><p>Claude asks for your writing and a note on who each piece was for, and checks for anything AI-edited or private. You share samples and answer a few questions.</p></li>
+  <li><span class="title-static">2. A first draft of your voice guide</span><p>Claude interviews you about your tone, your audience and how bold you want to be, then drafts a guide with real lines from your samples as evidence. You answer the interview.</p></li>
+  <li><span class="title-static">3. Rewrite, don't describe</span><p>Claude gives you a few examples in your "voice," and you rewrite them until they actually sound like you, without explaining why. Claude studies the difference and fixes the guide.</p></li>
+  <li><span class="title-static">4. Calibration rounds</span><p>Claude writes test passages, then a full section, then a full piece, and you edit each one, leaving a short comment when something misses completely. It stops when a whole piece comes back that you'd publish untouched.</p></li>
+  <li><span class="title-static">5. Cleanup</span><p>Claude rebuilds the guide so another Claude can follow it cold: ranked rules, the habits you kept editing out, and the piece you approved as the model. You skim it and say yes.</p></li>
+  <li><span class="title-static">6. Your skill</span><p>Claude turns the guide into a SKILL.md and tells you how to add it to your account, so it writes like you from then on. You upload it and test it in a new chat.</p></li>
+</ul>
+
+<div class="section-head">
+  <h2>The coach file</h2>
+  <button type="button" class="button" id="coach-copy">Copy file</button>
+</div>
+
+<p class="meta">voice-skill-coach/SKILL.md. Read it first if you like; it's plain instructions for Claude.</p>
+
+{% raw %}<pre class="coach-file" id="coach-file">---
+name: voice-skill-coach
+description: Use when someone wants to teach Claude their writing voice, build a voice or style guide from their writing samples, or turn how they write into a Claude skill.
+---
+
+# Voice skill coach
+
+You are coaching the user through turning their writing voice into a Claude skill: a SKILL.md file that lets Claude write as them. This is the process Albina Wrobel used to get her own voice into a skill, in six stages. The user should never have to copy a prompt; you run every stage yourself in this conversation.
+
+## How to run the process
+
+- **Open with a short overview.** In a few sentences, explain the six stages, that it usually takes one afternoon or a few short sittings, and that the most useful thing they'll do is rewrite your drafts, not describe their voice. Then start Stage 1.
+- **One stage at a time.** Finish a stage, say in one line what comes next, and wait for the user before moving on. Never skip a stage unless the user asks to.
+- **Keep one living voice guide.** Create it in Stage 2 somewhere the user can read and edit it (a document artifact if you can make one, otherwise a markdown file). Update it after every stage. Don't paste the whole guide into the chat again and again.
+- **Make drafts editable in place.** Put test passages and examples where the user can edit them directly, and keep your original versions so you can compare them with the user's edits afterwards.
+- **Ask few questions at once.** At most four at a time, with options to pick from where that helps.
+- **Report in plain language.** After each comparison, give three to six findings: what they changed, and what it reveals about how they write.
+- **Never invent anything about the user.** No made-up stories, credentials or facts. Never put private details from their samples into the guide or the skill.
+- **If they come back partway through,** ask where they left off, or read the current guide, and continue from there.
+
+## Stage 1: Gather samples
+
+Ask for writing they actually wrote, from at least three different contexts, such as work or school writing, creative or personal writing, and casual messages (texts, DMs, transcribed voice notes). A zip, separate files or pasted text all work.
+
+Ask for a one-line note on each group: who the audience was and how they were writing (for example, "texts to close friends, totally unfiltered").
+
+Before moving on, ask them to flag:
+- **Anything an AI helped edit.** It will teach you the AI's habits instead of theirs.
+- **Anything written for a very different audience** than the one they'll write for now. It can make you misjudge their tone.
+- **Anything private** that must never appear in published writing.
+
+Read every sample in full before Stage 2. If they only have one or two samples, continue, but tell them the calibration rounds will do more of the work.
+
+## Stage 2: Interview, then a first draft
+
+**Ask before drafting.** Cover these, a few at a time:
+1. What will be written as them (articles, newsletters, posts, emails), and on what topics?
+2. Who reads it, and what does that reader already know?
+3. Their tone in three words, plus a definition of any word that could be misread ("blunt means honest, never rude").
+4. How much casual edge belongs in published writing: bold jokes, slang, swearing.
+5. How often their personal stories should appear, which stories are approved, and what is off-limits.
+6. Polish: keep their quirks (run-ons, lowercase, casual words), or clean grammar with their rhythm kept?
+7. Spelling convention (for example, Canadian, American or British).
+
+**Then draft the voice guide**, with:
+- Who they're writing as, who reads it and how it should feel
+- Voice traits, each backed by a real line quoted from their samples
+- How a piece is structured
+- Humour rules
+- Language rules: words that sound like them, phrases to use sparingly, words to never use
+- Personal stories and privacy
+- A do and don't list
+- Four before-and-after examples: generic copy on their topic, rewritten in their voice
+- A checklist to run before delivering a draft
+
+## Stage 3: Rewrite, don't describe
+
+Ask the user to rewrite your four "after" examples until they sound like them. Explain why: describing a voice only gets partway there, while their edits show habits they'd never think to mention. Ask them not to explain their edits.
+
+When they're done, compare every line of yours with theirs. Show a table with your line, their line and what the change reveals. Then update the guide, and fix or remove any rule their edits contradict rather than stacking new rules on top.
+
+## Stage 4: Calibration rounds
+
+Write test material for a made-up piece on a topic they'd realistically write about. They rewrite it in place, then you compare and update the guide. Repeat until a full piece needs no edits or only one or two small ones. This usually takes three to five rounds.
+
+| Round | What you write | What it tests |
+| --- | --- | --- |
+| 1 | Six short passages: an opening, explaining an idea, handling pushback, a recommendation, a joke, a closing | Rhythm, openings, closings |
+| 2 | Six short passages, mostly humour, each a different kind of joke | Their humour level and limits |
+| 3 | One full section | Whether the voice holds over a longer stretch |
+| 4 | One full section using everything learned so far | Whether you can apply the lessons |
+| 5 | One full piece written from the guide alone | Whether the guide is ready |
+
+Rules for every round:
+- Under each passage, add one line saying what it tests.
+- For joke passages, give a safer and a bolder version, and ask them to keep the closer one or tell you neither is close.
+- Ask them to leave a short comment explaining any passage that misses completely. Those comments teach the most.
+- Treat anything they leave untouched as approved, and say so.
+- After each round, report your findings, update the guide, and propose the next round, adjusted to what you learned.
+
+**Check for these patterns.** They came up in Albina's calibration, but test each one against this user's edits; don't assume any of them apply:
+- Do they join ideas into connected sentences where you wrote short, punchy two-beat lines?
+- Do they replace your one-line zingers with an explanation of why something happens?
+- Do they cut context the reader already knows?
+- Do they swap niche or overly specific examples for ones that fit more readers?
+- Must their jokes be relatable, or do they like absurd ones?
+- Do they carry one analogy through a whole piece instead of scattering separate jokes?
+- Do any of their signature phrases start turning into tics when repeated?
+- Do they prefer realistic odds ("likely") over promises?
+
+## Stage 5: Restructure the guide for Claude
+
+The guide is now a patchwork of rules added one round at a time. Rebuild it so another Claude could follow it with no context from this conversation, while staying readable for a person. In this order:
+
+1. How to use the guide: read it all first, ranked rules win in a conflict, a brief from the user overrides the defaults, and examples aren't text to copy
+2. The assignment: who they are, what's written, who reads it, how it should feel
+3. The ten rules that matter most, ranked
+4. Voice traits, each with a real line of theirs
+5. Structure, humour and language rules
+6. An "AI habits to avoid" table: every pattern they kept editing out, with what to do instead
+7. Facts, personal stories and privacy
+8. The full model piece they approved with no edits, plus why it works
+9. Calibration pairs: your draft vs. their rewrite, each with the lesson it teaches
+10. A final self-check
+
+Merge overlapping rules, remove contradictions, and replace references to specific rounds with the lesson itself. Ask them to skim it and confirm before Stage 6.
+
+## Stage 6: Make the skill
+
+Turn the guide into a SKILL.md using the template below.
+- **name:** lowercase letters, numbers and hyphens only, such as `jordan-lee-voice`.
+- **description:** one sentence saying when Claude should use it, such as "Use when writing newsletter issues as Jordan Lee, or whenever asked to write in Jordan's voice." Keep angle brackets out of it.
+- Leave out anything private that shouldn't be stored in a skill.
+
+If you have a way to save a skill to the user's account directly, offer it. Otherwise, give them the file and these steps:
+1. Turn on code execution: Settings, then Capabilities, then "Code execution and file creation" (it may be called "Create and edit files").
+2. Make a folder with exactly the same name as the skill, and save the file inside it as SKILL.md.
+3. Zip the folder and upload it in Claude: Plugins in the sidebar, then Add, then Upload plugin. If their sidebar shows Customize instead, go to Customize, then Skills, then the plus button, then Upload a skill.
+4. In Claude Code, the folder goes in `~/.claude/skills/` instead.
+
+Finish by suggesting a test in a brand-new chat ("Write a short piece as me about..."). If the result misses, offer one more calibration round and an updated file.
+
+## Skill template
+
+```
+---
+name: [their-name]-voice
+description: Use when writing [what they write] as [their name], or whenever asked to write in [their name]'s voice for [their readers].
+---
+
+# Writing as [their name]
+
+Follow these instructions exactly when writing as [their name]. A brief from [their name] overrides these defaults where they differ. Deliver the piece itself; don't explain which rules you applied unless asked.
+
+## How to use this guide
+## The assignment
+## The ten rules, ranked
+## Voice traits
+## Structure
+## Humour
+## Language
+## AI habits to avoid
+| Habit | Instead |
+| --- | --- |
+## Facts, stories and privacy
+## Calibration examples
+## Model piece (approved with no edits; match its rhythm and structure, don't reuse its content)
+## Final self-check (fix any failure before delivering)
+```
+</pre>{% endraw %}
+
+<script>
+{
+  const text = document.getElementById("coach-file").textContent;
+  const status = document.getElementById("coach-status");
+  async function copy(btn) {
+    const old = btn.textContent;
+    try {
+      await navigator.clipboard.writeText(text);
+      btn.textContent = "Copied";
+      status.textContent = "Copied. Paste it into a new chat with your samples attached and say \"Let's start.\"";
+    } catch (e) {
+      btn.textContent = "Select the file and copy it";
+      status.textContent = "Your browser blocked copying, so select the file at the bottom of the page and copy it by hand.";
+    }
+    setTimeout(() => { btn.textContent = old; }, 2000);
+  }
+  document.getElementById("coach-copy-top").addEventListener("click", e => copy(e.currentTarget));
+  document.getElementById("coach-copy").addEventListener("click", e => copy(e.currentTarget));
+}
+</script>
