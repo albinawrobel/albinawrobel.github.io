@@ -33,6 +33,18 @@ webmaster_verifications:
 ga4_id: "G-WZ3RKPBN3M"                               # <-- EDIT  Google Analytics "Measurement ID", looks like G-ABC123XYZ
 clarity_id: "zkj47w722l"                           # <-- EDIT  Microsoft Clarity "Project ID", looks like k8x2abc9de
 
+# "Start here" list on the home page and the popular links in the footer.
+# Each line is a page's address and the short name shown in the footer.
+start_here:
+  - url: /resources/why-are-ads-using-ai/
+    label: Why so many ads are AI
+  - url: /resources/how-to-get-first-10-users/
+    label: Your first 10 users
+  - url: /resources/product-or-gtm-problem/
+    label: Product or GTM quiz
+  - url: /resources/make-claude-write-like-you/
+    label: Make Claude write like you
+
 # ---------- You can leave everything below alone ----------
 lang: en
 timezone: America/Toronto

@@ -3,6 +3,11 @@ layout: post
 type: guide
 title: "How to Get Your First 10 Users"
 description: "How to get your first 10 users after you build: who to message first, a simple outreach template, and which sign-ups actually count as real demand."
+last_modified_at: 2026-12-14
+related:
+  - /resources/word-of-mouth-without-referrals/
+  - /resources/product-or-gtm-problem/
+  - /resources/when-to-start-marketing-your-startup/
 ---
 
 <div class="test-card" markdown="1">
@@ -92,6 +97,8 @@ For the second ring, open with who connected you: "\[mutual contact\] mentioned 
 ## What happens after your first 10 users
 
 Once you have 10 people who stuck around, you have something a cold launch can't give you: proof. Their words become your landing page copy, their intros become your next ring and their reasons for staying tell you which audience to go after next. That's also when broader channels start working, because strangers finally have a reason to trust you that isn't just your word.
+
+*Once those first users stick, the next step is getting them to talk about you: [how to get word of mouth referrals without asking](/resources/word-of-mouth-without-referrals/).*
 
 ## Sources
 

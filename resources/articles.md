@@ -5,7 +5,7 @@ description: Every article on go-to-market strategy and growth marketing for sta
 permalink: /resources/articles/
 ---
 
-<p class="back"><a href="{{ '/resources/' | relative_url }}">← Resources</a></p>
+<p class="back"><a href="{{ '/resources/' | relative_url }}">All resources</a></p>
 
 # All articles.
 

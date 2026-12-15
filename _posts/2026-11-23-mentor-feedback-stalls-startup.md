@@ -4,6 +4,11 @@ title: "How Too Much Mentor Feedback Stalls Your Startup"
 description: "Mentor feedback can make a startup plan feel proven when it isn't. Why founders get stuck in the Fantasy Loop, and how to test your plan with real buyers."
 redirect_from:
   - /resources/stop-asking-your-mentor-ask-the-market/
+last_modified_at: 2026-12-14
+related:
+  - /resources/how-to-get-first-10-users/
+  - /resources/product-or-gtm-problem/
+  - /resources/when-to-start-marketing-your-startup/
 ---
 
 Most young founders I work with get feedback on their plans the same way: they build a strategy, say a model for landing their first clients, take it to a mentor, revise it and bring it back until everyone agrees it looks great. The problem is that through all of those rounds, not a single potential client has seen it, so the plan keeps getting better on paper without anyone checking it against the people it's supposed to win over. My hypothesis going in was that the more rounds a founder spends refining a plan with a mentor before testing it on real buyers, the more confident they feel and the less they actually know, so I went looking for what the research says.
@@ -65,6 +70,8 @@ If I were starting from zero, I would fill in a short card before reaching out t
 6. **What I bring my mentor:** the raw replies, objections word for word, and the numbers, rather than my own summary of them.
 
 This works at any size, too. Before Dropbox was public, the team posted a demo video, and its beta waitlist went from 5,000 to 75,000 people overnight ([TechCrunch](https://techcrunch.com/2011/10/19/dropbox-minimal-viable-product/)). Zappos founder Nick Swinmurn started by asking a local shoe store if he could take pictures of its shoes and put them online, with a deal that if anyone ordered a pair, he'd buy it from the store at full price ([Fortune](https://fortune.com/2012/09/05/nick-swinmurn-zappos-silent-founder)). Both of them found out that people wanted what they were offering before spending real money building it, and while your test will look different depending on your product, the principle stays the same: build it around wherever your buyer actually makes decisions.
+
+*Need people to test with? [How to get your first 10 users](/resources/how-to-get-first-10-users/) covers who to message first. Not sure whether your problem is the product or getting it in front of buyers? Take the [product or GTM problem quiz](/resources/product-or-gtm-problem/).*
 
 ## Did the hypothesis hold up?
 

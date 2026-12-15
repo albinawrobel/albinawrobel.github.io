@@ -3,6 +3,11 @@ layout: post
 title: "When Should You Start Marketing Your Startup?"
 headline: "When Should You Start Marketing Your Startup? (Earlier Than You Think, Just Not How You Think)"
 description: "Start marketing while you're still building, just not by promoting. Here's how to use your V1 to collect the user data that shapes V2."
+last_modified_at: 2026-12-14
+related:
+  - /resources/how-to-get-first-10-users/
+  - /resources/mentor-feedback-stalls-startup/
+  - /resources/product-or-gtm-problem/
 ---
 
 Most builders treat marketing as the last step: build the product, polish it, then figure out how to tell people about it. It feels logical, since there's nothing to promote yet, but you should do marketing while you're still building, just not the kind of marketing you're picturing. Treat your V1 like an empty parking lot: a place where you can make mistakes and learn from them without having to worry about any serious consequences.
@@ -49,6 +54,8 @@ Block out a few hours a week, the same way you'd block time for a sprint, and sp
 You'll know it's time to move from learning to promoting when the conversations start sounding the same. People describe the problem in similar words, your one-line pitch gets nods instead of confused looks, and a few of them ask when they can try it. That's your signal that V2 is pointed in the right direction and it's time to get real users, which is where my [First 10 Users guide](/resources/how-to-get-first-10-users/) picks up.
 
 Learning marketing on your V1 isn't about becoming a marketer; it's about making sure you're the one in the driver's seat when the product finally takes off. If you're not sure whether what's holding you back right now is the product or the marketing, try my [product or GTM problem self-diagnostic](/resources/product-or-gtm-problem/) quiz.
+
+*If most of your feedback so far has come from mentors instead of users, read [how too much mentor feedback stalls your startup](/resources/mentor-feedback-stalls-startup/).*
 
 ## Sources
 

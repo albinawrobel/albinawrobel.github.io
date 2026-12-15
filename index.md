@@ -54,6 +54,21 @@ You don't need traction, a finished product, a co-founder or a single marketing 
 
 <blockquote class="belief">The best way to learn is by doing.</blockquote>
 
+## Start here
+
+<ul class="list">
+{% for item in site.start_here %}
+  {% assign hit = site.posts | where: "url", item.url | first %}
+  {% unless hit %}{% assign hit = site.pages | where: "url", item.url | first %}{% endunless %}
+  {% if hit %}
+  <li>
+    <a class="title" href="{{ hit.url | relative_url }}">{{ hit.title }}</a>
+    {% if hit.description %}<p>{{ hit.description }}</p>{% endif %}
+  </li>
+  {% endif %}
+{% endfor %}
+</ul>
+
 ## Latest articles
 
 {% assign latest_articles = site.posts | where_exp: "p", "p.type != 'guide'" %}

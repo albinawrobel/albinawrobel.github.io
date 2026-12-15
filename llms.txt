@@ -25,7 +25,8 @@ permalink: /llms.txt
 
 ## Tools
 
-- [Do I Have a Product or GTM Problem?]({{ site.url }}/resources/product-or-gtm-problem/): a 10-question quiz for founders who aren't getting traction
+{% assign tools = site.pages | where: "tool", true | sort: "title" %}{% for t in tools %}
+- [{{ t.title }}]({{ site.url }}{{ t.url }}): {{ t.description }}{% endfor %}
 
 ## Optional
 

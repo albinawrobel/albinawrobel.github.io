@@ -9,7 +9,17 @@ layout: default
   <div class="prose">
     {{ content }}
   </div>
-  {% assign more = site.posts | where_exp: "p", "p.url != page.url" %}
+  {%- comment -%} "More resources": the posts and tools listed under related: in the front matter, topped up with the newest posts. {%- endcomment -%}
+  {% assign more = "" | split: "" %}
+  {% for u in page.related %}
+    {% assign hit = site.posts | where: "url", u | first %}
+    {% unless hit %}{% assign hit = site.pages | where: "url", u | first %}{% endunless %}
+    {% if hit %}{% assign more = more | push: hit %}{% endif %}
+  {% endfor %}
+  {% for p in site.posts %}
+    {% if more.size >= 3 %}{% break %}{% endif %}
+    {% unless p.url == page.url or page.related contains p.url %}{% assign more = more | push: p %}{% endunless %}
+  {% endfor %}
   {% if more.size > 0 %}
   <section class="more">
     <h2>More resources</h2>

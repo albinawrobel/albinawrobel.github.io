@@ -234,3 +234,8 @@ button.button { font:inherit; font-size:16px; font-weight:700; cursor:pointer; }
 .coach-tip { margin:22px 0 0 !important; font-size:17px; color:var(--muted); font-style:italic; }
 .coach-stages p { font-style:normal; }
 .coach-file { max-height:640px; overflow:auto; white-space:pre-wrap; overflow-wrap:anywhere; font-size:14.5px; }
+
+/* Footer: popular resources row */
+.site-footer .links.popular { margin-top:22px; }
+.site-footer .links.popular + .links { margin-top:10px; }
+.site-footer .links a { display:inline-block; margin-bottom:6px; }

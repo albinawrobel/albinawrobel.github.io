@@ -1,10 +1,15 @@
 ---
 layout: post
-title: "Why AI Ads Are Starting to Look the Same"
+title: "Why AI Ads All Look the Same (and How to Stand Out)"
 date: 2026-11-23 20:00:00 -0500
-description: "AI made ads cheap to make, so now they all look the same. What the Tragedy of the Commons says about AI marketing, and how small businesses can stand out."
+description: "Why do AI ads all look the same? Cheap AI tools are draining the commons. What the research says about trust, and how small businesses can still stand out."
 redirect_from:
   - /resources/tragedy-of-the-commons-ai-marketing/
+last_modified_at: 2026-12-14
+related:
+  - /resources/why-are-ads-using-ai/
+  - /resources/make-claude-write-like-you/
+  - /resources/word-of-mouth-without-referrals/
 ---
 
 While I was browsing Facebook ads to get a feel for what the current ad market looks like, the first ad I saw had this pop to it that really made it stand out. From experience, it was clear that this pop effect came from having AI create their ads. But the ad after that also had this pop, and so did the one after that. The more I kept scrolling, the more it started to feel like nine out of ten ads had this pop, and all of a sudden the ads that lacked pop were the ones I remembered. This led me to formulate my hypothesis: **The more businesses rely on AI to cut marketing costs, the less their content stands out, and the better their audiences get at recognizing it.**
@@ -74,6 +79,8 @@ The question remains: which should you pick? A good place to start is with what 
 ### My Recommendation for Small Businesses
 
 Before I give my pick, a quick disclosure: I'm a marketer myself, so take my recommendation with that in mind. I've tried to lay out the options fairly, and hiring someone isn't the only way to get this right. **For the average small business, I recommend Fusion content with a freelancer.** This way, AI tools can be used to mitigate costs, and a professional can be used to offer actual insight, or handle the parts customers actually see and remember, like your visuals and the headlines that are meant to grab attention. Following this method will help you optimize the time you invest into your media and is going to help it bring in the conversions you're after.
+
+*If you do use AI, make it sound like you, not like the average of every other brand: [how to train Claude to write like you](/resources/make-claude-write-like-you/).*
 
 ## Was I Right?
 

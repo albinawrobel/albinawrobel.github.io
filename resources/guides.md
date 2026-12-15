@@ -5,7 +5,7 @@ description: Short, step-by-step go-to-market guides for startups by Albina Wrob
 permalink: /resources/guides/
 ---
 
-<p class="back"><a href="{{ '/resources/' | relative_url }}">← Resources</a></p>
+<p class="back"><a href="{{ '/resources/' | relative_url }}">All resources</a></p>
 
 # All guides.
 

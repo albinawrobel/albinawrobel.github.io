@@ -1,15 +1,22 @@
 ---
 layout: post
 type: guide
-title: "How to Get Word of Mouth Without Asking for Referrals"
-description: "Asking for referrals is the weakest way to get word of mouth. Four research-backed ways to give users a story worth telling, with your startup in it."
+title: "How to Get Word of Mouth Referrals Without Asking"
+description: "How to get word of mouth referrals without asking for them: four research-backed ways to give users a story worth telling, with your startup in it."
 redirect_from:
   - /resources/word-of-mouth-referral-strategy/
+last_modified_at: 2026-12-14
+related:
+  - /resources/how-to-get-first-10-users/
+  - /resources/product-or-gtm-problem/
+  - /resources/mentor-feedback-stalls-startup/
 ---
 
 Once founders land their first users, the standard move for getting more is to ask for a referral, and it's usually the weakest way to get one. Asking "can you refer us to a friend?" is like asking your friend to be your wingman by walking up to strangers at a party and listing your best qualities. Technically they can do it, but it's awkward, it feels like work, and the strangers can tell it was your idea.
 
 That's a problem, because word of mouth is one of the strongest channels you'll ever have. A [2021 Nielsen study](https://www.nielsen.com/insights/2021/beyond-martech-building-trust-with-consumers-and-engaging-where-sentiment-is-high/) found that 88% of people trust recommendations from people they know more than any other channel, and an older [McKinsey study](https://www.mckinsey.com/featured-insights/marketing-sales/a-new-way-to-measure-word-of-mouth-marketing) estimated that word of mouth is the main factor behind 20–50% of purchase decisions. On top of that, McKinsey found the most powerful kind comes from someone's own direct experience, which makes up 50–80% of word-of-mouth activity. Your existing users are the ones with that direct experience, so they're sitting on the most valuable marketing you can get; you just can't pull it out of them by asking nicely.
+
+*Don't have users yet? Start with [how to get your first 10 users](/resources/how-to-get-first-10-users/), then come back here.*
 
 ## Why the referral ask backfires
 

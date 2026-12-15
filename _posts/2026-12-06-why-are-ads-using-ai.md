@@ -1,7 +1,12 @@
 ---
 layout: post
-title: "Why Are Ads Using AI?"
-description: "Why are ads using AI? It's cheaper, faster and pushed by platforms like Meta. Here's why AI ads all look the same, and why people now scroll past them."
+title: "Why Are So Many Ads AI Now?"
+description: "Why are so many ads AI now? Because AI is cheaper, faster and pushed by platforms like Meta. Here's why every ad looks the same, and why people scroll by."
+last_modified_at: 2026-12-14
+related:
+  - /resources/why-ai-ads-look-the-same/
+  - /resources/make-claude-write-like-you/
+  - /resources/when-to-start-marketing-your-startup/
 ---
 
 Ads are using AI because it makes them cheaper, faster and easier to test, and because the platforms that sell ad space are pushing businesses toward it as hard as they can. That's the short answer to why it feels like every ad on your feed is AI now. The longer answer looks a lot like the house-flipping market: once everyone has access to the same cheap, safe materials, every flipped house ends up with grey vinyl floors, white shaker cabinets and a "Live Laugh Love" energy you can feel through the listing photos.
@@ -35,6 +40,8 @@ I wrote a whole article on this side of it, [The Tragedy of the Commons in AI Ma
 Not really, and I don't think it's going anywhere. AI isn't the problem; using it as a replacement for having an idea is. A flipper who buys cheap flooring isn't doing anything wrong, but if the cheap flooring is the whole plan, the house blends into every other listing on the street. AI ads work the same way: the tool can save a small business thousands of dollars and hours of work, which is genuinely great for people who couldn't afford to advertise before.
 
 The catch is that when every ad looks AI-made, people start scrolling past anything that looks AI-made. Most of us have learned to spot the look within a second, and once we recognize it, we tune it out the same way we tune out a banner ad. So the thing that made AI ads attractive, being cheap and easy for everyone, is exactly what makes them easy to ignore.
+
+*Want your own ads and posts to stop sounding like everyone else's? Here's [how to train Claude to write like you](/resources/make-claude-write-like-you/).*
 
 ## So why is every ad AI now?
 
