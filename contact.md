@@ -8,11 +8,11 @@ permalink: /contact/
 
 # Let's find a time to talk.
 
-<p class="lede">Book a call below, or email me with a bit about what you're trying to grow and where it's stuck. Pitching me a problem works too.</p>
+<p class="lede">Book a call below, or email me. If you have a specific marketing problem, the pitch form walks you through what to include.</p>
 
 <div class="actions">
   <a class="button" href="https://calendar.app.google/g2ttvPG2wvmBxpqDA" target="_blank" rel="noopener">Book a call</a>
-  <a class="button secondary" href="mailto:{{ site.author.email }}?subject=A%20problem%20for%20you%20to%20solve">Pitch me a problem</a>
+  <a class="button secondary" href="{{ '/pitch/' | relative_url }}">Pitch me a problem</a>
 </div>
 <p class="email-line"><a href="mailto:{{ site.author.email }}?subject=Let's%20talk">{{ site.author.email }}</a></p>
 

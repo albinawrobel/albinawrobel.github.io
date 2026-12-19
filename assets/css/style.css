@@ -301,12 +301,17 @@ th { font-weight:400; }
 .answer .actions { margin:26px 0 0; }
 @media (max-width:820px) { .a-grid { grid-template-columns:1fr; gap:22px; } .answer { padding:24px 22px; } }
 
-.build { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:56px; align-items:start; margin-top:72px; }
-.build-text h2 { margin-top:0; }
-.build-text .list li:first-child { padding-top:0; }
-@media (max-width:900px) { .build { grid-template-columns:1fr; gap:36px; } }
+.proj-block { margin-top:72px; }
+.proj-block h2 { margin-top:0; margin-bottom:22px; }
+.proj-block > .list li { border-bottom:0; padding-top:0; padding-bottom:0; }
+.proj-block > .list:first-of-type { max-width:780px; }
+.proj-block > .list + .curve-card + .list { margin-top:48px; border-top:1px solid var(--line); padding-top:26px; }
+.proj-block .curve-card { position:static; margin-top:26px; display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); column-gap:44px; align-items:start; }
+.proj-block .curve-card > * { grid-column:2; }
+.proj-block .curve-card > svg { grid-column:1; grid-row:1 / span 8; align-self:center; }
+@media (max-width:900px) { .proj-block .curve-card { display:block; } }
 
-.curve-card { background:var(--card); border:1px solid var(--line); border-radius:22px; padding:26px 28px 24px; position:sticky; top:24px; }
+.curve-card { background:var(--card); border:1px solid var(--line); border-radius:22px; padding:26px 28px 24px; }
 .prose .curve-card { position:static; margin:28px 0; max-width:560px; }
 .curve-card h3 { margin:0 0 4px; font-size:26px; }
 .curve-sub { margin:0 0 6px; color:var(--muted); font-size:16px; }
@@ -330,11 +335,16 @@ th { font-weight:400; }
 .about h2 { margin-top:0; }
 .about-intro { font-size:20px; max-width:780px; margin:0 0 30px; }
 .about .timeline { max-width:820px; }
-.belief-line { margin:30px 0 0; font-family:var(--display); font-size:clamp(26px,4vw,36px); line-height:1.15; }
+.quote { margin:52px 0 0; }
+.quote blockquote { margin:0; font-family:var(--display); font-size:clamp(26px,4vw,36px); line-height:1.15; }
+.quote figcaption { margin-top:8px; color:var(--muted); font-size:16px; }
 
 .explore { margin-top:72px; }
 .explore h2 { margin-top:0; margin-bottom:6px; }
 .explore-lede { margin:0 0 6px; color:var(--muted); max-width:640px; }
+.explore .list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:56px; }
+.explore .list li { border-bottom:0; border-top:1px solid var(--line); }
+@media (max-width:700px) { .explore .list { grid-template-columns:1fr; } }
 .browse-by { margin:14px 0 0; font-size:16px; color:var(--muted); }
 .browse-by a { color:var(--purple); text-decoration:none; font-weight:500; }
 .browse-by a:hover { text-decoration:underline; }
@@ -351,3 +361,24 @@ th { font-weight:400; }
 .cta .button { background:var(--purple-light); border-color:var(--purple-light); color:var(--ink); }
 .cta .button:hover { background:var(--paper); border-color:var(--paper); }
 .project .meta { margin-top:-8px; }
+
+
+/* ---------- pitch form ---------- */
+.pitch-form { max-width:680px; margin-top:34px; }
+.pitch-form .field { margin:0 0 26px; }
+.pitch-form label, .pitch-form legend { display:block; font-weight:600; font-size:17px; padding:0; }
+.pitch-form .hint { margin:2px 0 8px; color:var(--muted); font-size:15.5px; }
+.pitch-form .opt { font-weight:400; color:var(--muted); }
+.pitch-form input[type=text], .pitch-form input[type=email], .pitch-form select, .pitch-form textarea { width:100%; line-height:1.4; font:inherit; font-size:17px; padding:12px 14px; border:1.5px solid var(--line); border-radius:10px; background:var(--card); color:var(--ink); }
+.pitch-form textarea { min-height:112px; resize:vertical; line-height:1.5; }
+.pitch-form input:focus, .pitch-form select:focus, .pitch-form textarea:focus { outline:3px solid var(--purple); outline-offset:1px; border-color:var(--purple); }
+.pitch-form .two { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+.pitch-form .trap { position:absolute; left:-9999px; }
+.pitch-form button.button { font:inherit; font-weight:500; cursor:pointer; }
+.pitch-form .fine { margin:14px 0 0; font-size:15px; color:var(--muted); }
+.pitch-form .fine a { color:var(--purple); }
+.pitch-status { margin:16px 0 0; font-weight:500; }
+.pitch-thanks { max-width:680px; margin-top:34px; padding:34px 36px; background:var(--card); border:1px solid var(--line); border-radius:22px; }
+.pitch-thanks h2 { margin:0 0 8px; font-size:32px; }
+.pitch-thanks p { margin:0; }
+@media (max-width:640px) { .pitch-form .two { grid-template-columns:1fr; gap:0; } }

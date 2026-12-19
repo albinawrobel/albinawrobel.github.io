@@ -7,9 +7,9 @@ permalink: /privacy/
 
 # Privacy
 
-<p class="lede">The short version: I use two analytics tools to see how people use this site, and I only get your name and email if you choose to email me or book a call. I don't sell anything about you to anyone.</p>
+<p class="lede">The short version: I use two analytics tools to see how people use this site, and I only get your name and email if you choose to email me, send the pitch form or book a call. I don't sell anything about you to anyone.</p>
 
-*Last updated: November 28, 2026*
+*Last updated: December 19, 2026*
 
 ## Who runs this site
 
@@ -25,17 +25,19 @@ This site is run by me, Albina Wrobel, in Toronto, Canada. If you have any quest
 
 **Emails.** If you email me, I get your email address and whatever you write. I use it to reply and to talk with you about your work.
 
+**The pitch form.** If you fill in the "Pitch me a problem" form, I get your name, email and whatever you write about your business or organization, and your answers pass through the form service (Formspree) that delivers them to my inbox. I use them to reply and to understand your problem.
+
 **Booking a call.** If you book a call, Google Calendar collects your name, email and anything you add to the booking. I use it to schedule and run the call.
 
 ## Who else sees it
 
-Google and Microsoft process the analytics data for me, and Google handles call bookings and email. Their servers may be outside Canada, including in the United States, so the information may be subject to the laws of those countries. You can read [Google's privacy policy](https://policies.google.com/privacy) and [Microsoft's privacy statement](https://privacy.microsoft.com/privacystatement).
+Google and Microsoft process the analytics data for me, Google handles call bookings and email, and Formspree handles pitch form submissions. Their servers may be outside Canada, including in the United States, so the information may be subject to the laws of those countries. You can read [Google's privacy policy](https://policies.google.com/privacy), [Microsoft's privacy statement](https://privacy.microsoft.com/privacystatement) and [Formspree's privacy policy](https://formspree.io/legal/privacy-policy).
 
 I don't sell or rent your information, and I don't share it with anyone else unless the law requires it.
 
 ## How long I keep it
 
-Analytics data is kept for the retention period set in each tool. I keep emails and booking details for as long as we're in touch about your work, and I'll delete them if you ask.
+Analytics data is kept for the retention period set in each tool. I keep emails, pitch form answers and booking details for as long as we're in touch about your work, and I'll delete them if you ask.
 
 ## Your choices
 

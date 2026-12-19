@@ -1,5 +1,7 @@
 <ul class="list">
-{%- for item in include.items %}
+{%- assign off = include.offset | default: 0 -%}
+{%- assign lim = include.limit | default: 99 -%}
+{%- for item in include.items limit: lim offset: off %}
   <li>
     <a class="title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
     <p>{{ item.overview | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
