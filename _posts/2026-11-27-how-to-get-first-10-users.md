@@ -1,4 +1,5 @@
 ---
+industry: [tech-startups]
 layout: post
 type: guide
 title: "How to Get Your First 10 Users"

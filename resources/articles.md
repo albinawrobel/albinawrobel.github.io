@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Articles
-description: Every article on go-to-market strategy and growth marketing for startups by Albina Wrobel. Free and open source.
+description: Every article on growth marketing, advertising and go-to-market strategy by Albina Wrobel. Free and open source.
 permalink: /resources/articles/
 ---
 
@@ -11,4 +11,4 @@ permalink: /resources/articles/
 
 {% include resource-sections.html %}
 
-{% include resource-items.html items=articles empty_title="Articles" empty_text="Longer reads on go-to-market strategy. In the works." %}
+{% include resource-items.html items=articles empty_title="Articles" empty_text="Longer reads on growth marketing. In the works." %}

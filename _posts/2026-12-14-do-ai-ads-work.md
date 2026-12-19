@@ -1,4 +1,5 @@
 ---
+industry: [everyone]
 layout: post
 title: "Do AI Ads Actually Work? What the Research Says"
 description: "Do AI ads work? Research shows they can match human ads on clicks but lose trust when people can tell. What young founders should know."

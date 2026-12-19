@@ -1,4 +1,5 @@
 ---
+industry: [tech-startups]
 layout: post
 title: "When Should You Start Marketing Your Startup?"
 headline: "When Should You Start Marketing Your Startup? (Earlier Than You Think, Just Not How You Think)"

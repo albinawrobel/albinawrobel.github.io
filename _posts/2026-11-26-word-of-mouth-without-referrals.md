@@ -1,4 +1,5 @@
 ---
+industry: [everyone, tech-startups]
 layout: post
 type: guide
 title: "How to Get Word of Mouth Referrals Without Asking"

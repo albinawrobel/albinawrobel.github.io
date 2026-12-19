@@ -23,7 +23,7 @@ This site is run by me, Albina Wrobel, in Toronto, Canada. If you have any quest
 
 **The self-diagnostic quiz.** Your answers stay in your browser. They aren't saved or sent to me or anyone else.
 
-**Emails.** If you email me, I get your email address and whatever you write. I use it to reply and to talk with you about your startup.
+**Emails.** If you email me, I get your email address and whatever you write. I use it to reply and to talk with you about your work.
 
 **Booking a call.** If you book a call, Google Calendar collects your name, email and anything you add to the booking. I use it to schedule and run the call.
 
@@ -35,7 +35,7 @@ I don't sell or rent your information, and I don't share it with anyone else unl
 
 ## How long I keep it
 
-Analytics data is kept for the retention period set in each tool. I keep emails and booking details for as long as we're in touch about your startup, and I'll delete them if you ask.
+Analytics data is kept for the retention period set in each tool. I keep emails and booking details for as long as we're in touch about your work, and I'll delete them if you ask.
 
 ## Your choices
 

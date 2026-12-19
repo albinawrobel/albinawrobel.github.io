@@ -7,12 +7,12 @@ permalink: /llms.txt
 
 > {{ site.description | strip_newlines | strip }}
 
-{{ site.title }} is a growth marketer in Toronto, Canada. She helps founders and builders of early tech startups take what they've built to market and get real feedback from buyers. Everything in Resources is free and open source under CC BY 4.0.
+{{ site.title }} is a growth marketer and builder in Toronto, Canada. She finds what's really holding growth back for businesses, organizations and startups, and builds the fix, from strategy to software. She also builds Zeloni (https://zeloni.app), email software for Klaviyo brands. Everything in Resources is free and open source under CC BY 4.0.
 
 ## Pages
 
-- [Home]({{ site.url }}/): who Albina is and how she helps founders
-- [Resources]({{ site.url }}/resources/): all free guides, articles and tools
+- [Home]({{ site.url }}/): who Albina is, how she works and what she's building
+- [Resources]({{ site.url }}/resources/): all free guides, articles and tools, sorted by industry
 - [Contact]({{ site.url }}/contact/): book a call or email Albina
 
 ## Guides

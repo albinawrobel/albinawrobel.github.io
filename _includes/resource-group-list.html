@@ -1,0 +1,14 @@
+<ul class="list">
+{%- for item in include.items %}
+  <li>
+    <a class="title" href="{{ item.url | relative_url }}">{{ item.title }}</a>{% if item.date %} <time>{{ item.date | date: "%b %-d, %Y" }}</time>{% endif %}
+    {% if item.description %}<p>{{ item.description }}</p>{% endif %}
+  </li>
+{%- endfor -%}
+{%- for item in include.ext %}
+  <li>
+    <a class="title" href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a> <span class="where">On {{ item.site }}</span>
+    {% if item.description %}<p>{{ item.description }}</p>{% endif %}
+  </li>
+{%- endfor %}
+</ul>

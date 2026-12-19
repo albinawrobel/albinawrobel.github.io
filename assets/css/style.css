@@ -239,3 +239,27 @@ button.button { font:inherit; font-size:16px; font-weight:700; cursor:pointer; }
 .site-footer .links.popular { margin-top:22px; }
 .site-footer .links.popular + .links { margin-top:10px; }
 .site-footer .links a { display:inline-block; margin-bottom:6px; }
+
+/* ---------- home: how I work, current projects ---------- */
+.steps { margin:0; padding-left:30px; }
+.steps > li { margin-bottom:22px; }
+.steps > li:last-child { margin-bottom:0; }
+.steps > li::marker { font-family:var(--display); font-size:22px; font-weight:700; color:var(--purple); }
+.steps h3 { margin:0 0 4px; font-size:22px; line-height:1.25; }
+.steps p { margin:0; }
+.projects { list-style:none; padding:0; margin:0; }
+.projects li { padding:22px 0; border-bottom:1px solid var(--line); }
+.projects li:first-child { padding-top:0; }
+.projects h3 { margin:0 0 6px; font-size:23px; line-height:1.25; }
+.projects h3 a { color:var(--purple); text-decoration:none; }
+.projects h3 a:hover { text-decoration:underline; }
+.projects p { margin:0; }
+.projects p a { color:var(--purple); text-decoration:none; }
+.projects p a:hover { text-decoration:underline; }
+
+/* ---------- resources: industry groups ---------- */
+.group h2 { margin-bottom:6px; }
+.group-intro { margin:0 0 4px; color:var(--muted); font-size:17px; }
+.group h3 { margin:28px 0 0; font-size:21px; }
+.where { order:3; margin-top:6px; font-size:14px; color:var(--muted); }
+.browse { margin-top:56px; font-weight:400; color:var(--muted); }

@@ -1,0 +1,14 @@
+# Resource groups on the Resources page, in the order they show.
+# To file a post or tool under a group, add its id to the page's front matter, e.g.
+#   industry: [everyone]            or            industry: [everyone, tech-startups]
+- id: everyone
+  name: Marketing for everyone
+  intro: Growth and advertising ideas that apply whatever you're trying to grow.
+- id: ecommerce
+  name: E-commerce and email
+  intro: Email marketing for online stores, published on zeloni.app.
+  more_url: https://zeloni.app/blog/all
+  more_label: See all 12 on zeloni.app
+- id: tech-startups
+  name: Tech startups
+  intro: Going to market with a new product, from first users to real demand.

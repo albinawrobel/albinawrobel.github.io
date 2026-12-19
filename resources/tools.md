@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Tools
-description: Free calculators and templates for checking your startup's marketing numbers, by Albina Wrobel.
+description: Free calculators, quizzes and templates for checking your marketing numbers, by Albina Wrobel.
 permalink: /resources/tools/
 ---
 
@@ -11,4 +11,4 @@ permalink: /resources/tools/
 
 {% include resource-sections.html %}
 
-{% include resource-items.html items=tools empty_title="Free GTM tools" empty_text="Simple calculators and templates for checking your marketing numbers. In the works." %}
+{% include resource-items.html items=tools empty_title="Free tools" empty_text="Simple calculators and templates for checking your marketing numbers. In the works." %}

@@ -1,4 +1,5 @@
 ---
+industry: [everyone]
 layout: post
 title: "Why AI Ads All Look the Same (and How to Stand Out)"
 date: 2026-11-23 20:00:00 -0500

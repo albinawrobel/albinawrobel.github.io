@@ -1,4 +1,5 @@
 ---
+industry: [tech-startups]
 layout: post
 title: "How Too Much Mentor Feedback Stalls Your Startup"
 description: "Mentor feedback can make a startup plan feel proven when it isn't. Why founders get stuck in the Fantasy Loop, and how to test your plan with real buyers."

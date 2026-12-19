@@ -1,4 +1,5 @@
 ---
+industry: [everyone]
 layout: post
 title: "Why Are So Many Ads AI Now?"
 description: "Why are so many ads AI now? Because AI is cheaper, faster and pushed by platforms like Meta. Here's why every ad looks the same, and why people scroll by."

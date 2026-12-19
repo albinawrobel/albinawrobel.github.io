@@ -1,0 +1,32 @@
+# Resources I wrote that live on other sites. They show in their group on the
+# Resources page and open the other site. type: article, guide or tool.
+- title: Flow Builder
+  url: https://zeloni.app/blog/tools/flow-builder
+  site: zeloni.app
+  type: tool
+  industry: [ecommerce]
+  description: Answer a few questions about your store and get the email and SMS flows to build, in order.
+- title: Segmentation Builder
+  url: https://zeloni.app/blog/tools/segment-builder
+  site: zeloni.app
+  type: tool
+  industry: [ecommerce]
+  description: Answer a few questions about your list and get the segments worth building first.
+- title: Unsubscribe Cost Calculator
+  url: https://zeloni.app/blog/tools/unsubscribe-cost
+  site: zeloni.app
+  type: tool
+  industry: [ecommerce]
+  description: Work out what each unsubscribe costs your store, using your own Klaviyo numbers.
+- title: The Klaviyo Flows Every Shopify Brand Should Set Up First
+  url: https://zeloni.app/blog/klaviyo-flows
+  site: zeloni.app
+  type: article
+  industry: [ecommerce]
+  description: The four core flows to build first, with 2026 benchmarks and setup steps.
+- title: "How to Reduce Unsubscribes in Klaviyo: 5 Fixes in Order"
+  url: https://zeloni.app/blog/reduce-klaviyo-unsubscribes
+  site: zeloni.app
+  type: article
+  industry: [ecommerce]
+  description: Five fixes in the order to try them, from a global unsubscribe to a sunset flow.
