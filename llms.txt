@@ -15,6 +15,10 @@ permalink: /llms.txt
 - [Resources]({{ site.url }}/resources/): all free guides, articles and tools, sorted by industry
 - [Contact]({{ site.url }}/contact/): book a call or email Albina
 
+## Projects
+{% assign projects = site.projects | sort: "order" %}{% for p in projects %}
+- [{{ p.title }}]({{ site.url }}{{ p.url }}): {{ p.description }}{% endfor %}
+
 ## Guides
 {% assign guides = site.posts | where: "type", "guide" %}{% for post in guides %}
 - [{{ post.title }}]({{ site.url }}{{ post.url }}): {{ post.description }}{% endfor %}

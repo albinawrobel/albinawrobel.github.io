@@ -1,0 +1,9 @@
+<ul class="list">
+{%- for item in include.items %}
+  <li>
+    <a class="title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
+    <p>{{ item.overview | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+    {% if item.status %}<span class="where">{{ item.status }}</span>{% endif %}
+  </li>
+{%- endfor %}
+</ul>

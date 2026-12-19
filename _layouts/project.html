@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<article class="post project">
+  <p class="back"><a href="{{ '/' | relative_url }}#projects">Back to projects</a></p>
+  <h1>{{ page.title }}</h1>
+  {% if page.status %}<p class="meta">{{ page.status }}</p>{% endif %}
+  {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+  <div class="prose">
+    {{ content }}
+  </div>
+  <aside class="cta">
+    <p><strong>Got a marketing problem like this one?</strong> Pitch it to me and I'll tell you whether it needs a strategy, a system or something built.</p>
+    <a class="button" href="mailto:{{ site.author.email }}?subject=A%20problem%20for%20you%20to%20solve">Pitch me a problem</a>
+  </aside>
+</article>
+<script src="{{ '/assets/js/home.js' | relative_url }}" defer></script>

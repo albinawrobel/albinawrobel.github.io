@@ -1,0 +1,21 @@
+<ul class="list">
+{%- for item in site.data.featured %}
+  {%- if item.external -%}
+  <li>
+    <a class="title" href="{{ item.external }}" target="_blank" rel="noopener">{{ item.title }}</a>
+    <p>{{ item.description }}</p>
+    <span class="where">Article on {{ item.site }}</span>
+  </li>
+  {%- else -%}
+    {%- assign hit = site.posts | where: "url", item.url | first -%}
+    {%- unless hit -%}{%- assign hit = site.pages | where: "url", item.url | first -%}{%- endunless -%}
+    {%- if hit -%}
+  <li>
+    <a class="title" href="{{ hit.url | relative_url }}">{{ hit.title }}</a>
+    {% if hit.description %}<p>{{ hit.description }}</p>{% endif %}
+    <span class="where">{% if hit.tool %}Tool{% elsif hit.type == "guide" %}Guide{% else %}Article{% endif %}</span>
+  </li>
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor %}
+</ul>

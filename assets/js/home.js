@@ -1,4 +1,4 @@
-/* Home page: situation picker, adoption curve, tabs. Runs in the browser only; nothing is saved or sent. */
+/* Situation picker and adoption curve (home page, and the demand model page). Runs in the browser only; nothing is saved or sent. */
 (function () {
   // ---- "What are you trying to grow?" ----
   var pills = document.querySelectorAll('.pill');
@@ -53,24 +53,4 @@
     });
     draw();
   }
-
-  // ---- Tabs: How I work / My story ----
-  var tabs = document.querySelectorAll('.tabs [role="tab"]');
-  var select = function (tab) {
-    tabs.forEach(function (t) {
-      var on = t === tab;
-      t.setAttribute('aria-selected', on ? 'true' : 'false');
-      t.tabIndex = on ? 0 : -1;
-      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
-    });
-  };
-  tabs.forEach(function (t, i) {
-    t.addEventListener('click', function () { select(t); });
-    t.addEventListener('keydown', function (e) {
-      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
-        var n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
-        select(n); n.focus();
-      }
-    });
-  });
 })();

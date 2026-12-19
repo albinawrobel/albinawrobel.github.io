@@ -1,0 +1,32 @@
+<div class="curve-card" id="curve">
+  <h3>Try it: how an idea catches on</h3>
+  <p class="curve-sub">A product, a program, a campaign or a cause. Move the sliders.</p>
+  <svg viewBox="0 0 640 400" role="img" aria-label="An S-shaped curve showing how many people have joined over time" id="curve-svg">
+    <line x1="56" y1="350" x2="616" y2="350" class="ax"/>
+    <line x1="56" y1="350" x2="56" y2="30" class="ax"/>
+    <text x="48" y="354" class="tk" text-anchor="end">0%</text>
+    <text x="48" y="194" class="tk" text-anchor="end">50%</text>
+    <text x="48" y="40" class="tk" text-anchor="end">100%</text>
+    <text x="336" y="388" class="tk" text-anchor="middle">time since launch</text>
+    <path id="curve-path" d="" class="cv"/>
+    <circle id="curve-dot" cx="0" cy="0" r="9" class="dt" visibility="hidden"/>
+    <text id="curve-label" x="0" y="0" class="lb" visibility="hidden">fastest growth</text>
+  </svg>
+  <div class="ctl">
+    <label for="sl-p">Found on its own</label>
+    <input type="range" id="sl-p" min="0.004" max="0.06" step="0.002" value="0.02">
+    <div class="hint"><span>Rare</span><span>Common</span></div>
+  </div>
+  <div class="ctl">
+    <label for="sl-q">Spread by word of mouth</label>
+    <input type="range" id="sl-q" min="0.05" max="0.6" step="0.01" value="0.3">
+    <div class="hint"><span>Rare</span><span>Common</span></div>
+  </div>
+  <div class="presets">
+    <button type="button" class="preset" data-p="0.05" data-q="0.1">Mostly found on its own</button>
+    <button type="button" class="preset" data-p="0.02" data-q="0.3">A bit of both</button>
+    <button type="button" class="preset" data-p="0.006" data-q="0.45">Mostly word of mouth</button>
+  </div>
+  <p class="readout" id="curve-read" aria-live="polite"></p>
+  <p class="curve-note">An illustration of the idea, not output from my model.</p>
+</div>

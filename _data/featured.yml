@@ -1,0 +1,9 @@
+# The short list under "Explore resources" on the home page, in this order.
+# For a page on this site, give its url. For a piece on another site, give external, title, site and description.
+- url: /resources/why-are-ads-using-ai/
+- url: /resources/how-to-get-first-10-users/
+- url: /resources/product-or-gtm-problem/
+- external: https://zeloni.app/blog/klaviyo-flows
+  title: The Klaviyo Flows Every Shopify Brand Should Set Up First
+  site: zeloni.app
+  description: The four core flows to build first, with 2026 benchmarks and setup steps.

@@ -57,7 +57,16 @@ plugins:
   - jekyll-sitemap
   - jekyll-feed
   - jekyll-redirect-from
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
 defaults:
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: project
   - scope:
       path: ""
     values:
