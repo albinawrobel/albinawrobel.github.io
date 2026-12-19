@@ -29,7 +29,7 @@ layout: default
   <li><span class="when">Local businesses</span><p>I went back to growth marketing with small businesses in my neighbourhood. Most of the owners were Gen X or boomers who, like my mom, weren't very tech-savvy. Communication was the hardest part: they didn't trust the digital market and didn't know enough about it to see what it could do for them, so even a great strategy went nowhere if I couldn't explain it in their terms. That's where I learned communication isn't extra. It's the foundation every strategy is built on.</p></li>
   <li><span class="when">Now</span><p>I take on marketing problems for businesses, organizations and startups, and when the right tool doesn't exist, I build it.</p></li>
 </ol>
-<figure class="quote"><blockquote>You learn by doing, and by falling over.</blockquote><figcaption>Richard Branson</figcaption></figure>
+<figure class="quote"><blockquote>“You learn by doing, and by falling over.”</blockquote><figcaption>— Richard Branson</figcaption></figure>
 </section>
 
 <section class="explore" id="resources">
@@ -40,9 +40,11 @@ layout: default
 <p class="browse-by">Or browse by industry: <a href="{{ '/resources/' | relative_url }}#everyone">Marketing for everyone</a>, <a href="{{ '/resources/' | relative_url }}#ecommerce">E-commerce and email</a>, <a href="{{ '/resources/' | relative_url }}#tech-startups">Tech startups</a>.</p>
 </section>
 
-<section class="cta-block pitch" id="pitch">
+<section class="pitch pitch-band" id="pitch">
+<div class="band-in">
 <h2>What are you trying to grow?</h2>
 <p class="pitch-lede">Pick the closest fit to see where growth usually gets stuck there. Or skip ahead and pitch me a problem.</p>
+<div class="split">
 <div class="pills" role="group" aria-label="Pick the closest fit">
   <button type="button" class="pill" data-k="business" aria-pressed="false">A small business</button>
   <button type="button" class="pill" data-k="nonprofit" aria-pressed="false">A nonprofit</button>
@@ -94,6 +96,8 @@ layout: default
     <a class="button" href="{{ '/pitch/' | relative_url }}">Pitch me a problem</a>
     <a class="button secondary" href="https://calendar.app.google/g2ttvPG2wvmBxpqDA" target="_blank" rel="noopener">Book a call</a>
   </div>
+</div>
+</div>
 </div>
 </section>
 

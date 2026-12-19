@@ -1,11 +1,11 @@
 ---
 layout: default
 ---
-<article class="post project">
+<article class="post project{% if page.paper %} paper{% endif %}">
   <p class="back"><a href="{{ '/' | relative_url }}#projects">Back to projects</a></p>
   <h1>{{ page.title }}</h1>
-  {% if page.status %}<p class="meta">{{ page.status }}</p>{% endif %}
-  {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+  {% if page.status and page.paper != true %}<p class="meta">{{ page.status }}</p>{% endif %}
+  {% if page.description and page.paper != true %}<p class="lede">{{ page.description }}</p>{% endif %}
   <div class="prose">
     {{ content }}
   </div>
