@@ -3,6 +3,8 @@ layout: project
 title: "Zeloni"
 description: "Zeloni lets email subscribers choose fewer emails from inside the email instead of unsubscribing. Software for Klaviyo brands, built by Albina Wrobel."
 overview: "People often unsubscribe because asking for fewer emails means leaving their inbox. [Zeloni](https://zeloni.app) adds a one-tap frequency choice inside Klaviyo emails, so subscribers can send less mail instead of leaving. Built from scratch, live, and open to its first pilot brands."
+link: "https://zeloni.app"
+link_label: "zeloni.app"
 status: "Live, open to pilot brands"
 order: 2
 ---

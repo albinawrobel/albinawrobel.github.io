@@ -5,7 +5,8 @@ description: Tell Albina Wrobel about a marketing problem you want solved. A few
 permalink: /pitch/
 ---
 
-# Pitch me a problem.
+<div class="pitch-page">
+<h1>Pitch me a problem.</h1>
 
 <p class="lede">Tell me what you're trying to grow and where it's stuck. The questions below are a guide, so short answers are fine. You don't need marketing vocabulary.</p>
 
@@ -76,6 +77,8 @@ permalink: /pitch/
 <div class="pitch-thanks" id="pitch-thanks" hidden>
   <h2>Thank you.</h2>
   <p>Your pitch is in. I'll read it and reply by email.</p>
+</div>
+
 </div>
 
 <script src="{{ '/assets/js/pitch.js' | relative_url }}" defer></script>

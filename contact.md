@@ -16,7 +16,7 @@ permalink: /contact/
 </div>
 <p class="email-line"><a href="mailto:{{ site.author.email }}?subject=Let's%20talk">{{ site.author.email }}</a></p>
 
-<section class="cta-block">
+<section class="note">
 <h2>You don't need to know marketing.</h2>
 <p>You don't need marketing experience or the right vocabulary to reach out. Tell me what you're trying to grow and where it's stuck. The worst case is a short call where you leave with a clearer next step.</p>
 </section>

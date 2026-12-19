@@ -470,3 +470,25 @@ body { overflow-x:clip; }
 main.wrap { padding-bottom:56px; }
 .curve-card .tk { font-size:22px; }
 .curve-card .lb { font-size:24px; }
+
+
+/* ---------- round: widths, centring, simple CTA ---------- */
+.intro { max-width:940px; }
+.proj-block > .list:first-of-type { max-width:none; }
+.proj-block .curve-card, .paper .curve-card, .paper .prose .curve-card { max-width:none; }
+.pitch-band .pitch-lede { margin-bottom:28px !important; }
+.pitch-band .button { font-size:17px; }
+.h1-link { font-family:var(--sans); font-size:18px; font-weight:500; letter-spacing:0; margin-left:10px; white-space:nowrap; vertical-align:baseline; color:var(--purple); text-decoration:none; }
+.h1-link:hover { text-decoration:underline; }
+.note { margin-top:64px; padding-top:30px; border-top:1px solid var(--line); max-width:680px; }
+.note h2 { margin:0 0 8px; font-size:30px; }
+.note p { margin:0; }
+.pitch-page { max-width:680px; margin:0 auto; text-align:center; }
+.pitch-page .lede { margin-left:auto; margin-right:auto; }
+.pitch-page .pitch-form, .pitch-page .pitch-thanks { text-align:left; margin-left:auto; margin-right:auto; }
+.pitch-page .pitch-form .fine, .pitch-page .pitch-status { text-align:center; }
+.paper { max-width:980px; margin-left:auto; margin-right:auto; }
+.paper .prose, .paper h1 { max-width:none; }
+.paper .cta { max-width:none; }
+.curve-card .tk { font-size:18px; }
+.curve-card .lb { font-size:21px; }
