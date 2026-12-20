@@ -18,21 +18,29 @@
 <section class="group" id="{{ g.id }}">
   {% unless include.hide_title %}<h2>{{ g.name }}</h2>{% endunless %}
   {% if g.intro %}<p class="group-intro">{{ g.intro }}</p>{% endif %}
+  <div class="group-cols">
   {%- assign n = g_guides.size | plus: x_guides.size -%}
   {%- if n > 0 %}
+  <div class="group-col">
   <h3>Guides</h3>
   {% include resource-group-list.html items=g_guides ext=x_guides %}
+  </div>
   {%- endif -%}
   {%- assign n = g_articles.size | plus: x_articles.size -%}
   {%- if n > 0 %}
+  <div class="group-col">
   <h3>Articles</h3>
   {% include resource-group-list.html items=g_articles ext=x_articles %}
+  </div>
   {%- endif -%}
   {%- assign n = g_tools.size | plus: x_tools.size -%}
   {%- if n > 0 %}
+  <div class="group-col">
   <h3>Tools</h3>
   {% include resource-group-list.html items=g_tools ext=x_tools %}
+  </div>
   {%- endif %}
+  </div>
   {% if g.more_url %}<p class="see-more"><a href="{{ g.more_url }}" target="_blank" rel="noopener">{{ g.more_label }}</a></p>{% endif %}
 </section>
   {%- endif -%}
