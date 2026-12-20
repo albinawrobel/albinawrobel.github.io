@@ -492,3 +492,22 @@ main.wrap { padding-bottom:56px; }
 .paper .cta { max-width:none; }
 .curve-card .tk { font-size:18px; }
 .curve-card .lb { font-size:21px; }
+
+
+/* ---------- Resources front page ---------- */
+.r-block { margin-top:56px; }
+.r-block h2 { margin:0 0 18px; font-size:32px; }
+.start { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:40px; }
+.start-item { display:block; border-top:2px solid var(--ink); padding-top:16px; text-decoration:none; color:var(--ink); }
+.start-item .ty { display:block; font-size:14.5px; font-weight:600; color:var(--purple); margin-bottom:4px; }
+.start-item .t { display:block; font-family:var(--display); font-size:25px; line-height:1.2; margin-bottom:8px; }
+.start-item .d { display:block; font-size:16.5px; color:var(--muted); line-height:1.5; }
+.start-item:hover .t { color:var(--purple); text-decoration:underline; }
+.browse-rows { border-bottom:1px solid var(--line); }
+.browse-row { display:flex; justify-content:space-between; align-items:baseline; gap:24px; padding:20px 0; border-top:1px solid var(--line); text-decoration:none; color:var(--ink); }
+.br-main { display:block; }
+.br-name { display:block; font-family:var(--display); font-size:26px; line-height:1.2; }
+.br-desc { display:block; margin-top:3px; color:var(--muted); font-size:17px; }
+.br-count { white-space:nowrap; color:var(--muted); font-size:16px; }
+.browse-row:hover .br-name { color:var(--purple); text-decoration:underline; }
+@media (max-width:820px) { .start { grid-template-columns:1fr; gap:26px; } .browse-row { flex-direction:column; gap:4px; } }

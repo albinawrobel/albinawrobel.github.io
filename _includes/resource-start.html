@@ -1,0 +1,14 @@
+{%- comment -%} The "Start here" row on the Resources page. Picks come from _data/start_here.yml. {%- endcomment -%}
+<div class="start">
+{%- for u in site.data.start_here %}
+  {%- assign hit = site.posts | where: "url", u | first -%}
+  {%- unless hit -%}{%- assign hit = site.pages | where: "url", u | first -%}{%- endunless -%}
+  {%- if hit %}
+  <a class="start-item" href="{{ hit.url | relative_url }}">
+    <span class="ty">{% if hit.tool %}Tool{% elsif hit.type == "guide" %}Guide{% else %}Article{% endif %}</span>
+    <span class="t">{{ hit.title }}</span>
+    {% if hit.description %}<span class="d">{{ hit.description }}</span>{% endif %}
+  </a>
+  {%- endif -%}
+{%- endfor %}
+</div>

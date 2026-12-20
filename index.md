@@ -37,7 +37,7 @@ layout: default
 <p class="explore-lede">Free articles, guides and tools on growth and marketing. Everything is open source, so use it however you like.</p>
 {% include resource-featured.html %}
 <p class="see-more"><a href="{{ '/resources/' | relative_url }}">Explore all resources</a></p>
-<p class="browse-by">Or browse by industry: <a href="{{ '/resources/' | relative_url }}#everyone">Marketing for everyone</a>, <a href="{{ '/resources/' | relative_url }}#ecommerce">E-commerce and email</a>, <a href="{{ '/resources/' | relative_url }}#tech-startups">Tech startups</a>.</p>
+<p class="browse-by">Or browse by industry: <a href="{{ '/resources/everyone/' | relative_url }}">Marketing for everyone</a>, <a href="{{ '/resources/ecommerce/' | relative_url }}">E-commerce and email</a>, <a href="{{ '/resources/tech-startups/' | relative_url }}">Tech startups</a>.</p>
 </section>
 
 <section class="pitch-band" id="pitch">
