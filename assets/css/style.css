@@ -524,3 +524,7 @@ main.wrap { padding-bottom:56px; }
 .portrait { width:180px; height:180px; object-fit:cover; border-radius:18px; }
 
 .rights { margin-top:36px; font-size:15px; color:var(--muted); }
+
+/* ---------- No orphans: never leave one lonely word on the last line ---------- */
+h1, h2, h3, .lede, .brand-name, .cta strong, figcaption { text-wrap: balance; }
+p, li, blockquote, .intro { text-wrap: pretty; }

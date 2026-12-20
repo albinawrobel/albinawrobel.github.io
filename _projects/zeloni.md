@@ -28,4 +28,4 @@ This is how I work on any problem. I looked at what already existed for email pr
 
 It's live and in a private beta. Zeloni is offering 30-day paid pilots to a small group of Klaviyo brands, and agencies can apply for the brands they manage. I'll share what I learn from the pilots here and on the [Zeloni blog](https://zeloni.app/blog).
 
-If you run email for a Klaviyo brand, you can [apply for the pilot](https://zeloni.app/beta). The details on privacy and data handling are on [zeloni.app](https://zeloni.app/privacy).
+If you run email for a Klaviyo brand, you can [apply for the pilot](https://zeloni.app/beta). The details on privacy and data handling are on&nbsp;[zeloni.app](https://zeloni.app/privacy).

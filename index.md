@@ -3,7 +3,7 @@ layout: default
 ---
 
 <section class="hero">
-<h1>I build the things I wish already existed.</h1>
+<h1>I build the things I&nbsp;wish already existed.</h1>
 <p class="lede">Growth marketer and builder for anyone with something to grow.</p>
 <p class="intro">When a marketing problem needs a model or software instead of another off-the-shelf tool, I make it. Pitch me a marketing problem and I'll tell you whether it needs a strategy, a system or something built.</p>
 <div class="actions">
