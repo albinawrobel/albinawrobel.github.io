@@ -6,13 +6,13 @@ permalink: /about/
 ---
 
 <div class="about-head">
-{%- if site.author.photo != "" %}
+{%- if site.author.photo and site.author.photo != "" %}
 <img class="portrait" src="{{ site.author.photo | relative_url }}" alt="Portrait of {{ site.author.name }}" width="180" height="180">
 {%- endif %}
 <div>
 <h1>Hi, I'm Albina.</h1>
 <p class="lede">I'm a growth marketer and builder. I find what's holding growth back, and when the right tool doesn't exist, I build it.</p>
-<p class="email-line"><a href="mailto:{{ site.author.email }}?subject=Hello">{{ site.author.email }}</a>{% if site.linkedin != "" %} <a class="plain" href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}</p>
+<p class="email-line"><a href="mailto:{{ site.author.email }}?subject=Hello">{{ site.author.email }}</a>{% if site.linkedin and site.linkedin != "" %} <a class="plain" href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}</p>
 </div>
 </div>
 

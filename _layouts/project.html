@@ -9,6 +9,7 @@ layout: default
   <div class="prose">
     {{ content }}
   </div>
+  {% if page.rights %}<p class="rights">© {{ site.time | date: '%Y' }} {{ site.author.name }}. All rights reserved. Please don't reproduce or reuse this page without permission. Linking to it is welcome.</p>{% endif %}
   <aside class="cta">
     <p><strong>Got a marketing problem like this one?</strong> Pitch it to me and I'll tell you whether it needs a strategy, a system or something built.</p>
     <a class="button" href="{{ '/pitch/' | relative_url }}">Pitch me a problem</a>

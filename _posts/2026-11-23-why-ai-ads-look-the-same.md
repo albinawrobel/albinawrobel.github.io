@@ -3,7 +3,7 @@ industry: [everyone]
 layout: post
 title: "Why AI Ads All Look the Same (and How to Stand Out)"
 date: 2026-11-23 20:00:00 -0500
-description: "Why do AI ads all look the same? Cheap AI tools are draining the commons. What the research says about trust, and how small businesses can still stand out."
+description: "Why do AI ads all look the same? Cheap AI tools are draining the commons. What the research says about trust, and how any brand can still stand out."
 redirect_from:
   - /resources/tragedy-of-the-commons-ai-marketing/
 last_modified_at: 2026-12-14

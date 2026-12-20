@@ -47,7 +47,7 @@ start_here:
   - url: /resources/how-to-get-first-10-users/
     label: Your first 10 users
   - url: /resources/product-or-gtm-problem/
-    label: Product or GTM quiz
+    label: Product or marketing problem quiz
   - url: /resources/make-claude-write-like-you/
     label: Make Claude write like you
 
@@ -86,5 +86,4 @@ social:
 exclude:
   - README.md
   - HOW-TO-EDIT.md
-  - about.md       # About page removed; everything lives on the home page
   - tools          # calculators are hidden for now; delete this line to bring them back

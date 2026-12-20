@@ -3,7 +3,7 @@ industry: [everyone, tech-startups]
 layout: post
 type: guide
 title: "How to Get Word of Mouth Referrals Without Asking"
-description: "How to get word of mouth referrals without asking for them: four research-backed ways to give users a story worth telling, with your startup in it."
+description: "How to get word of mouth referrals without asking for them: four research-backed ways to give users a story worth telling."
 redirect_from:
   - /resources/word-of-mouth-referral-strategy/
 last_modified_at: 2026-12-14

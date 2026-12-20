@@ -72,7 +72,7 @@ description: "One sentence summary. Shows in Google results."
 ```
 
 ## Add a new calculator or tool
-Copy `tools/roi-calculator.html`, give it a new name, and change the `title`, `description` and `permalink` at the top. Keep `tool: true` so it's listed automatically, and add an `industry:` line like the articles have. (Ask Claude to build the next one for you.)
+Copy `tools/roi-calculator.html`, give it a new name, and change the `title`, `description` and `permalink` at the top. Keep `tool: true` so it's listed automatically. Calculators in the `tools` folder are hidden right now because `_config.yml` has a line `- tools` under `exclude:`; delete that line to turn them on, and add an `industry:` line like the articles have. (Ask Claude to build the next one for you.)
 
 ## How the Resources page fills itself
 - **Start here** shows the three pieces listed in `_data/start_here.yml`. Swap the links to change them.

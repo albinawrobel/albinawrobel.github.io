@@ -1,5 +1,6 @@
 ---
 layout: project
+rights: true
 title: "A predictive model for marketing demand"
 description: "A forecasting model for how fast demand for a new product will grow, built on the Bass diffusion model. A work in progress by Albina Wrobel."
 overview: "A forecast of how fast a new product will be adopted, and where. Built on the Bass diffusion model, with its parameters estimated by nonlinear regression on real demand data, plus seasonal decomposition and geographic diffusion. Every version is backtested against past launches and scored on forecast error, so its accuracy is a number, not a claim."

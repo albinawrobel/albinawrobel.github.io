@@ -2,7 +2,7 @@
 industry: [everyone]
 layout: post
 title: "Do AI Ads Actually Work? What the Research Says"
-description: "Do AI ads work? Research shows they can match human ads on clicks but lose trust when people can tell. What young founders should know."
+description: "Do AI ads work? Research shows they can match human ads on clicks but lose trust when people can tell. What it means for your marketing."
 ---
 
 Do AI ads work? Often, yes, but the research points to one condition: they work when viewers don't read them as AI. In large field studies, AI ads match or beat human-made ones on clicks, while in surveys and lab experiments the same ads lose trust, creativity and memorability as soon as people know or suspect a machine made them. That gap between what an ad does and what people think of it is what decides whether AI ads are worth it for a young startup, where your ads are often the first thing anyone sees of you.
