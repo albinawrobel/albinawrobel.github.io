@@ -528,3 +528,15 @@ main.wrap { padding-bottom:56px; }
 /* ---------- No orphans: never leave one lonely word on the last line ---------- */
 h1, h2, h3, .lede, .brand-name, .cta strong, figcaption { text-wrap: balance; }
 p, li, blockquote, .intro { text-wrap: pretty; }
+
+/* ---------- Resources page: two-column browse lists ---------- */
+.r-two { display:grid; grid-template-columns:1fr 1fr; gap:72px; margin-top:64px; }
+.r-two .r-block { margin-top:0; }
+.mini-list { border-bottom:1px solid var(--line); }
+.mini-list a { display:flex; justify-content:space-between; align-items:baseline; gap:16px; padding:16px 0; border-top:1px solid var(--line); text-decoration:none; color:var(--ink); }
+.mini-list .n { font-family:var(--display); font-size:23px; line-height:1.2; }
+.mini-list .c { color:var(--muted); font-size:15.5px; }
+.mini-list a:hover .n { color:var(--purple); text-decoration:underline; }
+.start-item .d { display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+.r-block { margin-top:48px; }
+@media (max-width:820px) { .r-two { grid-template-columns:1fr; gap:40px; margin-top:48px; } }
