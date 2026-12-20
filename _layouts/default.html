@@ -17,7 +17,7 @@
     "description": "Growth marketer and builder who finds what's really holding growth back and builds the fix, from strategy to software.",
     "knowsAbout": ["Growth marketing", "Go-to-market strategy", "Email marketing", "Demand forecasting", "Market validation"],
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "York University" },
-    "sameAs": [{% if site.github != "" %}"https://github.com/{{ site.github }}"{% endif %}{% if site.linkedin != "" %}, "{{ site.linkedin }}"{% endif %}]
+    "sameAs": [{% if site.github != "" %}"https://github.com/{{ site.github }}"{% if site.linkedin != "" %}, {% endif %}{% endif %}{% if site.linkedin != "" %}"{{ site.linkedin }}"{% endif %}]
   }
   </script>
   {% endif %}

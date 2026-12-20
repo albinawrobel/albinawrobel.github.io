@@ -36,7 +36,7 @@ That taught me something I now build everything on: communication isn't a nice-t
 
 ## Building what's missing
 
-Some marketing problems need a model or software more than another off-the-shelf tool, so I build what's missing. [Zeloni]({{ '/projects/zeloni/' | relative_url }}) lets email subscribers choose fewer emails instead of unsubscribing. I'm also building [a predictive model for marketing demand]({{ '/projects/predictive-demand-model/' | relative_url }}), which is still in progress.
+Some marketing problems need a model or software more than another off-the-shelf tool, so I build what's missing. [Zeloni]({{ '/projects/zeloni/' | relative_url }}) ([zeloni.app](https://zeloni.app)) lets email subscribers choose fewer emails instead of unsubscribing. You can read its own [about page](https://zeloni.app/about) too. I'm also building [a predictive model for marketing demand]({{ '/projects/predictive-demand-model/' | relative_url }}), which is still in progress.
 
 ## What I'm doing now
 
