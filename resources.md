@@ -33,7 +33,7 @@ permalink: /resources/
 </section>
 
 <section class="r-block">
-<h2>Browse by type</h2>
+<h2>Browse by format</h2>
 <div class="browse-rows">
   {%- assign all_guides = site.posts | where: "type", "guide" -%}
   {%- assign all_articles = site.posts | where_exp: "p", "p.type != 'guide'" -%}
