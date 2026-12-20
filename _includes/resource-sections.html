@@ -7,3 +7,7 @@
 {%- assign guides = site.posts | where: "type", "guide" -%}
 {%- assign articles = site.posts | where_exp: "p", "p.type != 'guide'" -%}
 {%- assign tools = site.pages | where: "tool", true | sort: "title" -%}
+
+{%- assign x_guides = site.data.external | where: "type", "guide" -%}
+{%- assign x_articles = site.data.external | where: "type", "article" -%}
+{%- assign x_tools = site.data.external | where: "type", "tool" -%}

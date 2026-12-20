@@ -1,14 +1,20 @@
 ---
 layout: default
 title: About
-description: Albina Wrobel started growth marketing at 15, helping her mom's dog daycare reach six figures in its first year. Now she helps startups find their go-to-market.
+description: Albina Wrobel is a growth marketer and builder in Toronto. She started at 15 with her mom's dog daycare, studied astrophysics and builds marketing tools.
 permalink: /about/
 ---
 
-
-# Hi, I'm Albina.
-
-<p class="lede">I'm a growth marketer who learned by doing. Now I help startups figure out their first go-to-market strategy.</p>
+<div class="about-head">
+{%- if site.author.photo != "" %}
+<img class="portrait" src="{{ site.author.photo | relative_url }}" alt="Portrait of {{ site.author.name }}" width="180" height="180">
+{%- endif %}
+<div>
+<h1>Hi, I'm Albina.</h1>
+<p class="lede">I'm a growth marketer and builder. I find what's holding growth back, and when the right tool doesn't exist, I build it.</p>
+<p class="email-line"><a href="mailto:{{ site.author.email }}?subject=Hello">{{ site.author.email }}</a>{% if site.linkedin != "" %} <a class="plain" href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}</p>
+</div>
+</div>
 
 ## Where it started
 
@@ -18,25 +24,25 @@ I didn't know anything about marketing. I learned by doing. I reframed our busin
 
 ## A detour through astrophysics
 
-I spent two years studying astrophysics at York University.
+I spent two years studying astrophysics at York University. It trained me to model complex systems with math and test ideas against data, and that's still how I approach growth.
 
 ## Back to growth marketing
 
-My latest venture was going back to growth marketing with local small businesses in my neighbourhood. Most of the owners were Gen X or boomers who, like my mom, weren't very tech-savvy. The goal was to build up their digital presence so they could take advantage of how the market had shifted.
+My next step was going back to growth marketing with local small businesses in my neighbourhood. Most of the owners were Gen X or boomers who, like my mom, weren't very tech-savvy. The goal was to build up their digital presence so they could take advantage of how the market had shifted.
 
 Communication was my biggest challenge. My clients didn't trust the digital market, and they didn't know enough about it to see what it could do for them. I could build a solid strategy, but if I couldn't explain it in their terms and earn their trust first, it never got off the ground.
 
 That taught me something I now build everything on: communication isn't a nice-to-have on top of the strategy. It's the foundation. If the people involved don't understand and believe in the plan, the plan doesn't exist.
 
+## Building what's missing
+
+Some marketing problems need a model or software more than another off-the-shelf tool, so I build what's missing. [Zeloni]({{ '/projects/zeloni/' | relative_url }}) lets email subscribers choose fewer emails instead of unsubscribing. I'm also building [a predictive model for marketing demand]({{ '/projects/predictive-demand-model/' | relative_url }}), which is still in progress.
+
 ## What I'm doing now
 
-I'm taking a year off school to work with startups. I want to combine my experience building a business from the ground up with my ability to communicate with people from all kinds of backgrounds, and help young builders get real customer feedback from the market so they can keep perfecting their craft.
-
-Every business needs its own model. My job is to help you find yours.
-
-<blockquote class="belief">The best way to learn is by doing.</blockquote>
+I'm taking a year off school to focus on growth marketing for businesses, organizations and startups. Every business needs its own model. My job is to help you find yours.
 
 <div class="actions">
-  <a class="button" href="{{ '/contact/' | relative_url }}">Let's talk</a>
-  <a class="button secondary" href="{{ '/resources/' | relative_url }}">Read the resources</a>
+  <a class="button" href="{{ '/pitch/' | relative_url }}">Pitch me a problem</a>
+  <a class="button secondary" href="https://calendar.app.google/g2ttvPG2wvmBxpqDA" target="_blank" rel="noopener">Book a call</a>
 </div>

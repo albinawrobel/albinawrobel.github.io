@@ -511,3 +511,12 @@ main.wrap { padding-bottom:56px; }
 .br-count { white-space:nowrap; color:var(--muted); font-size:16px; }
 .browse-row:hover .br-name { color:var(--purple); text-decoration:underline; }
 @media (max-width:820px) { .start { grid-template-columns:1fr; gap:26px; } .browse-row { flex-direction:column; gap:4px; } }
+
+
+/* ---------- About page ---------- */
+.about-head { display:flex; gap:36px; align-items:center; flex-wrap:wrap; margin-bottom:12px; }
+.about-head h1 { margin-bottom:12px; }
+.about-head .lede { margin-bottom:12px; }
+.about-head .email-line { margin:0; }
+.about-head .plain { margin-left:18px; color:var(--purple); font-weight:500; }
+.portrait { width:180px; height:180px; object-fit:cover; border-radius:18px; }

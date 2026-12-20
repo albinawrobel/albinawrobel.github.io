@@ -11,4 +11,4 @@ permalink: /resources/articles/
 
 {% include resource-sections.html %}
 
-{% include resource-items.html items=articles empty_title="Articles" empty_text="Longer reads on growth marketing. In the works." %}
+{% include resource-items.html items=articles ext=x_articles empty_title="Articles" empty_text="Longer reads on growth marketing. In the works." %}

@@ -1,12 +1,42 @@
 # How to edit your site (no coding needed)
 
-Do everything on github.com in your `albinawrobel.github.io` repository. To edit a file, click it, then click the pencil icon. When you're done, click **Commit changes**. The live site updates in about 1–2 minutes.
+Do everything on github.com in your `albinawrobel.github.io` repository. To edit a file, click it, then click the pencil icon. When you're done, click **Commit changes**. The live site updates in about 1 to 2 minutes.
 
-## Your details: `_config.yml`
-Your name, tagline, email, booking link and social links all live here. Change the lines marked `<-- EDIT`.
+**After any change:** open the **Actions** tab and wait for the green check. Then open your site and press **Ctrl + F5** (or **Cmd + Shift + R** on a Mac) to see the new version. If the check turns red, don't worry: your old site stays up. Send the error to Claude.
 
-## Your home page: `index.md`
-Your intro, the GTM loop, what you help with and your story all live here. Edit the text between the tags; leave the `<...>` parts alone.
+To upload several files at once: **Add file → Upload files**, drag in the files (keep their folders), then **Commit changes**.
+
+## Where everything lives
+
+| What you want to change | File |
+|---|---|
+| Name, tagline, email, LinkedIn, headshot, tracking | `_config.yml` |
+| Home page (headline, intro, "How I work", closing call to action) | `index.md` |
+| About page | `about.md` |
+| Contact page | `contact.md` |
+| "Pitch me a problem" form questions | `pitch.md` |
+| Where the form sends answers | `pitch_form` in `_config.yml` |
+| Current projects (Zeloni, the demand model) | the `_projects` folder |
+| The three "Start here" picks on the Resources page | `_data/start_here.yml` |
+| The four pieces under "Explore resources" on the home page | `_data/featured.yml` |
+| The links in the footer | `start_here` in `_config.yml` |
+| The three resource categories (names and descriptions) | `_data/industries.yml` |
+| Your pieces that live on other sites, like zeloni.app | `_data/external.yml` |
+| Colours and fonts | top of `assets/css/style.css` |
+| Privacy page | `privacy.md` |
+
+Edit the text between the tags and leave the `<...>` parts alone.
+
+## Turn on the pitch form (one time)
+1. Make a free account at formspree.io and create a new form that sends to your email.
+2. Copy the form's link. It looks like `https://formspree.io/f/abcdwxyz`.
+3. Open `_config.yml`, find the line `pitch_form: ""` and paste the link between the quotes. Commit.
+
+Until you do this, the form opens an email with the answers filled in instead.
+
+## Add your headshot to the About page
+1. Upload a square-ish photo to `assets/img/` (for example `albina.jpg`).
+2. In `_config.yml`, under `author:`, set `photo: "/assets/img/albina.jpg"`. Commit.
 
 ## Write a new article
 1. Open the `_posts` folder.
@@ -18,12 +48,15 @@ Your intro, the GTM loop, what you help with and your story all live here. Edit 
 ```
 ---
 layout: post
+industry: [everyone]
 title: "Your headline here"
-description: "One sentence summary. Shows in Google results."
+description: "One sentence summary, 120 to 155 characters. Shows in Google results."
 ---
 ```
 
-5. Commit. The article appears on your Home and Resources pages automatically.
+5. Commit. The article appears on the Resources page and in its category automatically.
+
+`industry` decides which category page it appears on. Use one or more of `everyone`, `ecommerce` and `tech-startups`, for example `industry: [everyone, tech-startups]`. If you leave it out, the piece only shows on the "all articles" page.
 
 ## Write a new guide
 Guides are short, step-by-step pieces (under about 5 minutes). Make one exactly like an article, in the `_posts` folder, but add `type: guide` to the top:
@@ -32,22 +65,41 @@ Guides are short, step-by-step pieces (under about 5 minutes). Make one exactly 
 ---
 layout: post
 type: guide
+industry: [everyone]
 title: "Your headline here"
 description: "One sentence summary. Shows in Google results."
 ---
 ```
 
-It shows under **Guides** on the Resources page instead of Articles.
+## Add a new calculator or tool
+Copy `tools/roi-calculator.html`, give it a new name, and change the `title`, `description` and `permalink` at the top. Keep `tool: true` so it's listed automatically, and add an `industry:` line like the articles have. (Ask Claude to build the next one for you.)
 
 ## How the Resources page fills itself
-- Each section (Guides, Articles, Tools) shows your 3 newest pieces.
-- Once a section has more than 3, an "Explore all →" link appears that opens the full list (`/resources/guides/`, `/resources/articles/`, `/resources/tools/`).
-- A section with nothing in it shows a "coming soon" card.
+- **Start here** shows the three pieces listed in `_data/start_here.yml`. Swap the links to change them.
+- **Browse by category** lists the groups in `_data/industries.yml`. Each opens a page with everything filed under it. The counts update by themselves.
+- **Browse by format** opens the full lists of guides, articles and tools.
+- To add a piece that lives on another site, add an entry to `_data/external.yml`.
 
-Delete the sample article (`_posts/2026-11-22-article-template.md`) once you've published a real one.
+Delete nothing from `_posts` except pieces you want gone. The sample article (`2026-11-22-article-template.md`) is switched off and never shows.
 
-## Add a new calculator or tool
-Copy `tools/roi-calculator.html`, give it a new name, and change the `title`, `description` and `permalink` at the top. Keep `tool: true` so it's listed automatically. (Ask Claude to build the next one for you.)
+## Add or edit a project
+Each project is one file in the `_projects` folder. Copy `zeloni.md`, rename it, and change the top:
+
+```
+---
+layout: project
+title: "Project name"
+description: "One sentence for Google, 120 to 155 characters."
+overview: "The short paragraph shown on the home page. You can include a [link](https://example.com)."
+status: "In progress"
+order: 3
+---
+```
+
+- `order` sets the order on the home page (1 comes first).
+- On the home page the interactive curve sits under the first project (the demand model). Add `link: "https://example.com"` and `link_label: "example.com"` to show a small link beside the title.
+- For a research-style page like the demand model, add `paper: true`.
+- Below the top section, write the page in Markdown with `## Headings`.
 
 ## Markdown cheat sheet
 - `## Heading`, `### Smaller heading`
@@ -56,3 +108,6 @@ Copy `tools/roi-calculator.html`, give it a new name, and change the `title`, `d
 - `- bullet`
 - `> quote`
 - Three backticks ``` above and below a code block
+
+## Don't touch
+`_layouts`, `_includes`, `assets/js` and the bottom half of `_config.yml`. They run the site. Ask Claude if you want something there changed.

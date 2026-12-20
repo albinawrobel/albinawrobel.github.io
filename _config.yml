@@ -21,6 +21,7 @@ pitch_form: ""
 author:
   name: "Albina Wrobel"
   email: "wrobelalbina@gmail.com"
+  photo: ""   # a headshot for the About page: upload it to assets/img/ then put its path here, e.g. /assets/img/albina.jpg
 
 # Contact & social links. Leave a line as "" to hide it.
 booking_url: ""                          # add a Cal.com / Calendly link later
