@@ -16,7 +16,7 @@ baseurl: ""
 # Where the "Pitch me a problem" form sends its answers. Paste your Formspree
 # link here (looks like https://formspree.io/f/abcdwxyz). Until you do, the form
 # opens an email with the answers filled in instead.
-pitch_form: ""
+pitch_form: "https://formspree.io/f/xwlbrebz"
 
 author:
   name: "Albina Wrobel"
