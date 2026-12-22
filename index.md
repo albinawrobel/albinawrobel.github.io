@@ -1,51 +1,109 @@
 ---
 layout: default
+wide: true
+closing: true
 ---
 
 <section class="hero">
+<div class="hero-text">
 <h1>I build the things I&nbsp;wish already existed.</h1>
-<p class="lede">Growth marketer and builder for anyone with something to grow.</p>
-<p class="intro">When a marketing problem needs a model or software instead of another off-the-shelf tool, I make it. Pitch me a marketing problem and I'll tell you whether it needs a strategy, a system or something built.</p>
+<p>Hi, I’m Albina, a growth marketer and builder for anyone with something to grow.</p>
 <div class="actions">
   <a class="button" href="{{ '/pitch/' | relative_url }}">Pitch me a problem</a>
-  <a class="button secondary" href="https://calendar.app.google/g2ttvPG2wvmBxpqDA" target="_blank" rel="noopener">Book a call</a>
+  <a class="textlink" href="https://calendar.app.google/g2ttvPG2wvmBxpqDA" target="_blank" rel="noopener">Book a call</a>
+</div>
+</div>
+<img class="hero-photo" src="{{ site.author.photo | relative_url }}" alt="Portrait of {{ site.author.name }}" width="720" height="720" fetchpriority="high">
+</section>
+
+<div class="body">
+
+<section class="two" id="projects">
+<h2>Building what’s missing</h2>
+<div>
+<div class="copy" markdown="1">
+
+Some marketing problems need a model or software more than another off-the-shelf tool, so I build what's missing. [Zeloni]({{ '/projects/zeloni/' | relative_url }}) ([zeloni.app](https://zeloni.app)) lets email subscribers choose fewer emails instead of unsubscribing. You can read its own [about page](https://zeloni.app/about) too. I'm also building [a predictive model for marketing demand]({{ '/projects/predictive-demand-model/' | relative_url }}), which is still in progress.
+
+</div>
+<ul class="rows">
+{%- assign projects = site.projects | sort: "order" %}
+{%- for p in projects %}
+  <li><a href="{{ p.url | relative_url }}"><span class="t">{{ p.title }}</span><span class="k">{{ p.status | split: "," | first }}</span></a></li>
+{%- endfor %}
+</ul>
 </div>
 </section>
 
-<section class="proj-block" id="projects">
-<h2>Current projects</h2>
-{% assign projects = site.projects | sort: "order" %}
-{% include project-items.html items=projects limit=1 %}
-{% include curve.html %}
-{% include project-items.html items=projects offset=1 %}
+<section class="two">
+<h2>Where it started</h2>
+<div>
+<div class="copy" markdown="1">
+
+When I was 15, my mom opened a dog daycare, right before COVID hit. Suddenly everything had to be digital, and my mom wasn't very tech-savvy, so I took over all of it, marketing included.
+
+I didn't know anything about marketing. I learned by doing. I reframed our business model, came up with a customer acquisition strategy and a customer retention strategy, and together they generated six figures in revenue in the first year. I stayed for a little over three years before shifting my focus to school.
+
+</div>
+<div class="pets">
+  <figure>
+    <img src="{{ '/assets/img/lexa.jpg' | relative_url }}" alt="Lexa, a curly black dog, sitting on the train" width="420" height="420" loading="lazy">
+    <figcaption><b>Lexa</b>Squirrels killed: 1&nbsp;(and&nbsp;counting)</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/img/casper.jpg' | relative_url }}" alt="Casper, a white poodle, sitting upright in an armchair" width="420" height="420" loading="lazy">
+    <figcaption><b>Casper</b>Might be a government spy.</figcaption>
+  </figure>
+</div>
+</div>
 </section>
 
-<section class="about" id="how-i-work">
-<h2>How I work</h2>
-<p class="about-intro">Three things shape how I approach a problem. I learned marketing by doing it for real customers, astrophysics trained me to model systems with math, and I build software. So I start by finding the real problem, use what already exists if it fits, build what's missing, and check whether it worked.</p>
-<ol class="timeline">
-  <li><span class="when">Age 15</span><p>My mom opened a dog daycare right before COVID hit. She wasn't very tech-savvy, so I took over everything digital, including marketing. I didn't know anything about marketing, so I learned by doing: I reframed our business model and built a customer acquisition and retention strategy that generated <strong>six figures in revenue in the first year</strong>. I stayed for over three years.</p></li>
-  <li><span class="when">Astrophysics</span><p>I studied astrophysics at York University for two years. It trained me to model complex systems with math and test ideas against data, and that's still how I approach growth.</p></li>
-  <li><span class="when">Local businesses</span><p>I went back to growth marketing with small businesses in my neighbourhood. Most of the owners were Gen X or boomers who, like my mom, weren't very tech-savvy. Communication was the hardest part: they didn't trust the digital market and didn't know enough about it to see what it could do for them, so even a great strategy went nowhere if I couldn't explain it in their terms. That's where I learned communication isn't extra. It's the foundation every strategy is built on.</p></li>
-  <li><span class="when">Now</span><p>I take on marketing problems for businesses, organizations and startups, and when the right tool doesn't exist, I build it.</p></li>
-</ol>
-<figure class="quote"><blockquote>“You learn by doing, and by falling over.”</blockquote><figcaption>— Richard Branson</figcaption></figure>
+<section class="two">
+<h2>A detour through&nbsp;astrophysics</h2>
+<div>
+<div class="copy" markdown="1">
+
+I spent two years studying astrophysics at York University. It trained me to model complex systems with math and test ideas against data, and that's still how I approach growth.
+
+</div>
+</div>
 </section>
 
-<section class="explore" id="resources">
-<h2>Explore resources</h2>
-<p class="explore-lede">Free articles, guides and tools on growth and marketing. Everything is open source, so use it however you like.</p>
+<section class="two">
+<h2>Back to growth&nbsp;marketing</h2>
+<div>
+<div class="copy" markdown="1">
+
+My next step was going back to growth marketing with local small businesses in my neighbourhood. Most of the owners were Gen X or boomers who, like my mom, weren't very tech-savvy. The goal was to build up their digital presence so they could take advantage of how the market had shifted.
+
+Communication was my biggest challenge. My clients didn't trust the digital market, and they didn't know enough about it to see what it could do for them. I could build a solid strategy, but if I couldn't explain it in their terms and earn their trust first, it never got off the ground.
+
+That taught me something I now build everything on: communication isn't a nice-to-have on top of the strategy. It's the foundation. If the people involved don't understand and believe in the plan, the plan doesn't exist.
+
+</div>
+</div>
+</section>
+
+<section class="two">
+<h2>What I’m doing now</h2>
+<div>
+<div class="copy" markdown="1">
+
+I'm taking a year off school to focus on growth marketing for businesses, organizations and startups. Every business needs its own model. My job is to help you find yours.
+
+</div>
+</div>
+</section>
+
+<section class="two" id="resources">
+<div>
+<h2>Free resources</h2>
+<p class="side">Everything is open source, so use it however you like.</p>
+</div>
+<div>
 {% include resource-featured.html %}
-<p class="see-more"><a href="{{ '/resources/' | relative_url }}">Explore all resources</a></p>
-<p class="browse-by">Or browse by industry: <a href="{{ '/resources/everyone/' | relative_url }}">Marketing for everyone</a>, <a href="{{ '/resources/ecommerce/' | relative_url }}">E-commerce and email</a>, <a href="{{ '/resources/tech-startups/' | relative_url }}">Tech startups</a>.</p>
-</section>
-
-<section class="pitch-band" id="pitch">
-<div class="band-in">
-<h2>What are you trying to grow?</h2>
-<p class="pitch-lede">Tell me what it is and where it's stuck. I'll tell you whether it needs a strategy, a system or something built.</p>
-<a class="button" href="{{ '/pitch/' | relative_url }}">Pitch me a problem</a>
+<p class="more-link"><a href="{{ '/resources/' | relative_url }}">All resources</a></p>
 </div>
 </section>
 
-<script src="{{ '/assets/js/home.js' | relative_url }}" defer></script>
+</div>

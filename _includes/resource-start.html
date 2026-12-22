@@ -1,13 +1,21 @@
-{%- comment -%} The "Start here" row on the Resources page. Picks come from _data/start_here.yml. {%- endcomment -%}
+{%- comment -%} The three "Start here" cards on the Resources page. Picks come from _data/start_here.yml. {%- endcomment -%}
 <div class="start">
-{%- for u in site.data.start_here %}
-  {%- assign hit = site.posts | where: "url", u | first -%}
-  {%- unless hit -%}{%- assign hit = site.pages | where: "url", u | first -%}{%- endunless -%}
+{%- for s in site.data.start_here %}
+  {%- assign hit = site.posts | where: "url", s.url | first -%}
+  {%- unless hit -%}{%- assign hit = site.pages | where: "url", s.url | first -%}{%- endunless -%}
   {%- if hit %}
-  <a class="start-item" href="{{ hit.url | relative_url }}">
-    <span class="ty">{% if hit.tool %}Tool{% elsif hit.type == "guide" %}Guide{% else %}Article{% endif %}</span>
+  <a href="{{ hit.url | relative_url }}">
     <span class="t">{{ hit.title }}</span>
-    {% if hit.description %}<span class="d">{{ hit.description }}</span>{% endif %}
+    <span class="d">{{ s.short | default: hit.description }}</span>
+    <span class="k">{% if hit.tool %}Tool{% elsif hit.type == "guide" %}Guide{% else %}Article{% endif %}</span>
+    {%- case s.art -%}
+    {%- when "rings" %}
+    <svg aria-hidden="true" width="230" height="190" viewBox="0 0 230 190" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="190" cy="150" r="40"/><circle cx="190" cy="150" r="85"/><circle cx="190" cy="150" r="130"/><circle cx="190" cy="150" r="9" fill="currentColor"/></svg>
+    {%- when "ads" %}
+    <svg aria-hidden="true" width="250" height="170" viewBox="0 0 250 170" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="20" y="50" width="62" height="86" rx="5"/><rect x="94" y="50" width="62" height="86" rx="5"/><rect x="168" y="50" width="62" height="86" rx="5"/><g fill="currentColor"><circle cx="51" cy="84" r="13"/><circle cx="125" cy="84" r="13"/><circle cx="199" cy="84" r="13"/></g><path d="M34 116h34M108 116h34M182 116h34"/></svg>
+    {%- when "quiz" %}
+    <svg aria-hidden="true" width="250" height="150" viewBox="0 0 250 150"><rect x="50" y="40" width="170" height="34" rx="17" fill="#F0BBC4"/><rect x="50" y="86" width="170" height="34" rx="17" fill="none" stroke="#F0BBC4" stroke-width="1.6"/><circle cx="70" cy="57" r="7" fill="#2F211E"/><circle cx="70" cy="103" r="7" fill="none" stroke="#F0BBC4" stroke-width="1.6"/></svg>
+    {%- endcase %}
   </a>
   {%- endif -%}
 {%- endfor %}

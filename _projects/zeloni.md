@@ -7,7 +7,7 @@ overview: "People often unsubscribe because asking for fewer emails means leavin
 link: "https://zeloni.app"
 link_label: "zeloni.app"
 status: "Live, open to pilot brands"
-order: 2
+order: 1
 ---
 
 ## The problem

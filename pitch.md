@@ -3,17 +3,21 @@ layout: default
 title: Pitch me a problem
 description: Tell Albina Wrobel about a marketing problem you want solved. A few short questions help her see what you're trying to grow and where it's stuck.
 permalink: /pitch/
+wide: true
 ---
 
 <div class="pitch-page">
+<div>
 <h1>Pitch me a problem.</h1>
 
-<p class="lede">Tell me what you're trying to grow and where it's stuck. The questions below are a guide, so short answers are fine. You don't need marketing vocabulary.</p>
+<p class="lede">Tell me what you're trying to grow and where it's stuck. Short answers are fine. You don't need marketing vocabulary.</p>
+</div>
 
+<div>
 <form class="pitch-form" id="pitch-form" method="post" action="{{ site.pitch_form }}" data-endpoint="{{ site.pitch_form }}" data-email="{{ site.author.email }}">
   <input type="hidden" name="_subject" value="A problem for you to solve">
   <p class="trap" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
-  <div class="two">
+  <div class="pair">
     <div class="field">
       <label for="f-name">Your name</label>
       <input type="text" id="f-name" name="name" required autocomplete="name">
@@ -23,7 +27,7 @@ permalink: /pitch/
       <input type="email" id="f-email" name="email" required autocomplete="email">
     </div>
   </div>
-  <div class="two">
+  <div class="pair">
     <div class="field">
       <label for="f-org">What's it called? <span class="opt">(optional)</span></label>
       <input type="text" id="f-org" name="organization" autocomplete="organization">
@@ -77,6 +81,7 @@ permalink: /pitch/
 <div class="pitch-thanks" id="pitch-thanks" hidden>
   <h2>Thank you.</h2>
   <p>Your pitch is in. I'll read it and reply by email.</p>
+</div>
 </div>
 
 </div>

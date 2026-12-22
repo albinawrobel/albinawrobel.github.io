@@ -11,15 +11,16 @@ To upload several files at once: **Add file → Upload files**, drag in the file
 | What you want to change | File |
 |---|---|
 | Name, tagline, email, LinkedIn, headshot, tracking | `_config.yml` |
-| Home page (headline, intro, "How I work", closing call to action) | `index.md` |
-| About page | `about.md` |
+| Home page (headline, your story, Lexa and Casper) | `index.md` |
+| "What are you trying to grow?" section at the bottom of pages | `_includes/closing.html` |
+| Old About page, which now sends people to the home page | `about.md` |
 | Contact page | `contact.md` |
 | "Pitch me a problem" form questions | `pitch.md` |
 | Where the form sends answers | `pitch_form` in `_config.yml` |
 | Current projects (Zeloni, the demand model) | the `_projects` folder |
 | The three "Start here" picks on the Resources page | `_data/start_here.yml` |
-| The four pieces under "Explore resources" on the home page | `_data/featured.yml` |
-| The links in the footer | `start_here` in `_config.yml` |
+| The three pieces under "Free resources" on the home page (the first three in the list show) | `_data/featured.yml` |
+| Footer links | ask Claude (`_layouts/default.html`) |
 | The three resource categories (names and descriptions) | `_data/industries.yml` |
 | Your pieces that live on other sites, like zeloni.app | `_data/external.yml` |
 | Colours and fonts | top of `assets/css/style.css` |
@@ -34,7 +35,7 @@ Edit the text between the tags and leave the `<...>` parts alone.
 
 Until you do this, the form opens an email with the answers filled in instead.
 
-## Add your headshot to the About page
+## Change your photo on the home page
 1. Upload a square-ish photo to `assets/img/` (for example `albina.jpg`).
 2. In `_config.yml`, under `author:`, set `photo: "/assets/img/albina.jpg"`. Commit.
 
@@ -75,9 +76,9 @@ description: "One sentence summary. Shows in Google results."
 Copy `tools/roi-calculator.html`, give it a new name, and change the `title`, `description` and `permalink` at the top. Keep `tool: true` so it's listed automatically. Calculators in the `tools` folder are hidden right now because `_config.yml` has a line `- tools` under `exclude:`; delete that line to turn them on, and add an `industry:` line like the articles have. (Ask Claude to build the next one for you.)
 
 ## How the Resources page fills itself
-- **Start here** shows the three pieces listed in `_data/start_here.yml`. Swap the links to change them.
-- **Browse by category** lists the groups in `_data/industries.yml`. Each opens a page with everything filed under it. The counts update by themselves.
-- **Browse by format** opens the full lists of guides, articles and tools.
+- **Start here** shows the three pieces listed in `_data/start_here.yml`. Swap the links to change them, and write a new `short` line for each.
+- **The topic lists** come from the groups in `_data/industries.yml`. New pieces show up by themselves. Clicking a topic name opens a page with summaries.
+- **By format** opens the full lists of guides, articles and tools.
 - To add a piece that lives on another site, add an entry to `_data/external.yml`.
 
 Delete nothing from `_posts` except pieces you want gone. The sample article (`2026-11-22-article-template.md`) is switched off and never shows.
@@ -90,14 +91,13 @@ Each project is one file in the `_projects` folder. Copy `zeloni.md`, rename it,
 layout: project
 title: "Project name"
 description: "One sentence for Google, 120 to 155 characters."
-overview: "The short paragraph shown on the home page. You can include a [link](https://example.com)."
 status: "In progress"
 order: 3
 ---
 ```
 
 - `order` sets the order on the home page (1 comes first).
-- On the home page the interactive curve sits under the first project (the demand model). Add `link: "https://example.com"` and `link_label: "example.com"` to show a small link beside the title.
+- The home page shows the title and the first word or two of `status` (up to the first comma). Add `link: "https://example.com"` and `link_label: "example.com"` to show a small link under the title.
 - For a research-style page like the demand model, add `paper: true`.
 - Below the top section, write the page in Markdown with `## Headings`.
 

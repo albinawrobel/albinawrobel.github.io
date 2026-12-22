@@ -11,7 +11,7 @@ permalink: /llms.txt
 
 ## Pages
 
-- [Home]({{ site.url }}/): who Albina is, how she works and what she's building
+- [Home]({{ site.url }}/): who Albina is, her background and what she's building
 - [Resources]({{ site.url }}/resources/): all free guides, articles and tools, sorted by industry
 - [Contact]({{ site.url }}/contact/): book a call or email Albina
 

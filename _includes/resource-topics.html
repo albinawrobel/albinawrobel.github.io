@@ -1,0 +1,32 @@
+{%- comment -%}
+  The Resources page lists: one block per topic in _data/industries.yml, titles only.
+  Newest articles and guides first, then tools, then pieces on other sites.
+{%- endcomment -%}
+{%- for g in site.data.industries -%}
+  {%- assign g_posts = site.posts | where_exp: "p", "p.industry contains g.id" -%}
+  {%- assign g_tools = site.pages | where: "tool", true | where_exp: "p", "p.industry contains g.id" | sort: "title" -%}
+  {%- assign g_ext = site.data.external | where_exp: "e", "e.industry contains g.id" -%}
+  {%- assign total = g_posts.size | plus: g_tools.size | plus: g_ext.size -%}
+  {%- if total > 0 %}
+<section class="two" id="{{ g.id }}">
+<div>
+<h2><a href="{{ '/resources/' | append: g.id | append: '/' | relative_url }}">{{ g.name }}</a></h2>
+{% if g.intro %}<p class="side">{{ g.intro }}</p>{% endif %}
+</div>
+<div>
+<ul class="rows">
+{%- for p in g_posts %}
+  <li><a href="{{ p.url | relative_url }}"><span class="t">{{ p.title }}</span><span class="k">{% if p.type == "guide" %}Guide{% else %}Article{% endif %}</span></a></li>
+{%- endfor %}
+{%- for p in g_tools %}
+  <li><a href="{{ p.url | relative_url }}"><span class="t">{{ p.title }}</span><span class="k">Tool</span></a></li>
+{%- endfor %}
+{%- for e in g_ext %}
+  <li><a href="{{ e.url }}" target="_blank" rel="noopener"><span class="t">{{ e.title }}</span><span class="k">{{ e.type | capitalize }}</span></a></li>
+{%- endfor %}
+</ul>
+{% if g.more_url %}<p class="more-link"><a href="{{ g.more_url }}" target="_blank" rel="noopener">{{ g.more_label }}</a></p>{% endif %}
+</div>
+</section>
+  {%- endif -%}
+{%- endfor -%}
