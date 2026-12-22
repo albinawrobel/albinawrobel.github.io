@@ -1,36 +1,50 @@
 ---
 layout: default
-title: Gatling privacy policy
-description: What the Gatling Android app reads on the phone and in Gmail, where that information stays, and how to remove it.
-permalink: /gatling/privacy/
-noindex: true
-sitemap: false
+title: Privacy
+description: How Albina Wrobel's website collects and uses information, including analytics, emails and call bookings, and how to ask for your information to be deleted.
+permalink: /privacy/
 ---
 
-# Gatling privacy policy
+# Privacy
 
-*Last updated: December 22, 2026*
+<p class="lede">The short version: I use two analytics tools to see how people use this site, and I only get your name and email if you choose to email me, send the pitch form or book a call. I don't sell anything about you to anyone.</p>
 
-Gatling is a personal Android app made by me, Albina Wrobel, for my own phone. This page covers the app. The [website privacy policy](/privacy/) covers this website.
+*Last updated: December 19, 2026*
 
-## What the app reads
+## Who runs this site
 
-**Contacts.** When a call comes in, Gatling checks whether the number is in the phone's contacts.
+This site is run by me, Albina Wrobel, in Toronto, Canada. If you have any questions about your information, email me at [{{ site.author.email }}](mailto:{{ site.author.email }}).
 
-**Phone calls.** Gatling sees the number of an incoming call and decides whether it rings or is silenced. It does not listen to or record calls.
+## What I collect and why
 
-**Gmail.** With permission, Gatling has read-only access to Gmail. It looks for order emails from Voilà to find delivery dates and times. It cannot send, change or delete email.
+**Google Analytics.** It tells me which pages people visit, how they found the site, roughly where they are (city or country), and what kind of device and browser they use. It uses cookies to do this. I use it to see which resources are useful and what to write next.
 
-## Where the information goes
+**Microsoft Clarity.** It shows me how people scroll and click, including recordings of visits, so I can spot parts of the site that are confusing. It also uses cookies. Clarity is switched off on the self-diagnostic quiz, so your quiz answers are never recorded.
 
-The app keeps silenced numbers, allowed numbers and delivery times on the phone. It does not send them, or anything from contacts or email, to me or to any server. It does not sell or share information, show ads or use analytics.
+**The self-diagnostic quiz.** Your answers stay in your browser. They aren't saved or sent to me or anyone else.
 
-Gatling's use of information received from Google APIs follows the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+**Emails.** If you email me, I get your email address and whatever you write. I use it to reply and to talk with you about your work.
 
-## Removing it
+**The pitch form.** If you fill in the "Pitch me a problem" form, I get your name, email and whatever you write about your business or organization, and your answers pass through the form service (Formspree) that delivers them to my inbox. I use them to reply and to understand your problem.
 
-Uninstalling Gatling deletes what it saved on the phone. Gmail access can be removed at any time in [Google Account connections](https://myaccount.google.com/connections).
+**Booking a call.** If you book a call, Google Calendar collects your name, email and anything you add to the booking. I use it to schedule and run the call.
 
-## Questions
+## Who else sees it
 
-Email [{{ site.author.email }}](mailto:{{ site.author.email }}).
+Google and Microsoft process the analytics data for me, Google handles call bookings and email, and Formspree handles pitch form submissions. Their servers may be outside Canada, including in the United States, so the information may be subject to the laws of those countries. You can read [Google's privacy policy](https://policies.google.com/privacy), [Microsoft's privacy statement](https://privacy.microsoft.com/privacystatement) and [Formspree's privacy policy](https://formspree.io/legal/privacy-policy).
+
+I don't sell or rent your information, and I don't share it with anyone else unless the law requires it.
+
+## How long I keep it
+
+Analytics data is kept for the retention period set in each tool. I keep emails, pitch form answers and booking details for as long as we're in touch about your work, and I'll delete them if you ask.
+
+## Your choices
+
+- You can block or delete cookies in your browser settings, or use Google's [Analytics opt-out add-on](https://tools.google.com/dlpage/gaoptout).
+- You can ask me what information I have about you, ask me to correct it or ask me to delete it. Just email me.
+- If you have a concern I haven't resolved, you can contact the [Office of the Privacy Commissioner of Canada](https://www.priv.gc.ca/).
+
+## Changes
+
+If I change how this site handles information, I'll update this page and the date at the top.
