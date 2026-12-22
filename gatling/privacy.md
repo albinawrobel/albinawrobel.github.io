@@ -19,11 +19,13 @@ Gatling is a personal Android app made by me, Albina Wrobel, for my own phone. T
 
 **Phone calls.** Gatling sees the number of an incoming call and decides whether it rings or is silenced. It does not listen to or record calls.
 
+**Message notifications.** With permission, Gatling has notification access, which Android grants for all notifications. Gatling only looks at Google Messages notifications, to get the number of someone new who texted so I can approve them. It ignores other apps' notifications and does not save message contents.
+
 **Gmail.** With permission, Gatling has read-only access to Gmail. It looks for order emails from Voilà to find delivery dates and times. It cannot send, change or delete email.
 
 ## Where the information goes
 
-The app keeps silenced numbers, allowed numbers and delivery times on the phone. It does not send them, or anything from contacts or email, to me or to any server. It does not sell or share information, show ads or use analytics.
+The app keeps silenced numbers, numbers that texted, allowed and not-approved numbers, and delivery times on the phone. It does not send them, or anything from contacts, notifications or email, to me or to any server. It does not sell or share information, show ads or use analytics.
 
 Gatling's use of information received from Google APIs follows the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 
